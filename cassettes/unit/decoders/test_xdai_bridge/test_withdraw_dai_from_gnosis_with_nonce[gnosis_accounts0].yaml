@@ -1,0 +1,250 @@
+interactions:
+- request:
+    body: '{"id": 0, "jsonrpc": "2.0", "method": "eth_getTransactionByHash", "params":
+      ["0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57"]}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '147'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - rotki/1.44.4.dev62+g9d777e9aa5
+    method: POST
+    uri: https://api.blockscout.com/100/json-rpc
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","result": {"accessList":[],"blockHash":"0xd5b13f63bad08e95cc461b32bb533aea4c484479da2a74805d097f9b79dae30b","blockNumber":"0x2f60019","chainId":"0x64","from":"0xb05d3bace325a7b6ca297c0367a34726021718ef","gas":"0x2e7ae","gasPrice":"0x8d","hash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","input":"0x","maxFeePerGas":"0x9e","maxPriorityFeePerGas":"0x1","nonce":"0x1e","r":"0x15e8fd1c8a82f852fcf9b98850153429bbbe32ce2fc761a1373be60e2d065ade","s":"0x60423484f1d8be8faaaf20cabe6f4e647d4f3a8187ae90e43f2be1ed9b305283","to":"0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6","transactionIndex":"0x4e","type":"0x2","v":"0x0","value":"0xe956d3ad468130000","yParity":"0x0"},"id":
+        0}
+
+        '
+    headers:
+      CF-RAY:
+      - a66afd443b3e1b0a-TXL
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 08 Dec 2026 10:12:01 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MfCdNi7XHMPHVzRPHOgeHrNtQn2pAGW0CcDX0X7D9SGevp6hq%2FoAFLpPoAhtgk9TRwytnVIPdltF%2BH1lwa%2FxA0L1LFH1rTkpJEVJedNt7cqRC3HvCz%2BngnBnbFO7mSCExrx8pWDiKuNovOuK0VmW4g%3D%3D"}]}'
+      Server:
+      - cloudflare
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '710'
+      strict-transport-security:
+      - max-age=31536000; includeSubDomains
+      vary:
+      - accept-encoding
+      x-credits-remaining:
+      - '99100'
+      x-ratelimit-limit:
+      - '5'
+      x-ratelimit-remaining:
+      - '4'
+      x-ratelimit-reset:
+      - '664'
+      x-request-id:
+      - 88aa3a29090dd940db8de51aa21fb64a
+    status:
+      code: 200
+      message: OK
+- request:
+    body: '{"id": 0, "jsonrpc": "2.0", "method": "eth_getBlockByNumber", "params":
+      ["0x2f60019", false]}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '93'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - rotki/1.44.4.dev62+g9d777e9aa5
+    method: POST
+    uri: https://api.blockscout.com/100/json-rpc
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","result": {"baseFeePerGas":"0x8c","blobGasUsed":"0x0","difficulty":"0x0","excessBlobGas":"0x0","extraData":"0x726275696c6465722d676e6f736973","gasLimit":"0x103a718","gasUsed":"0xe75064","hash":"0xd5b13f63bad08e95cc461b32bb533aea4c484479da2a74805d097f9b79dae30b","logsBloom":"0x147105214421da5051f382248990410420a1108248c414215300790302786d2250098203201b9b2004004001200c8013106138006206eb09001913420061008a048021520bc00008da0c0a0b4012a0308046225a17a2040632b210548003090048001230224842f800085002020469193054105168b42b0086089510053c805828c834049410080080042a040141141002411035184c3128200540c885c0e7085b60120a0880901822e523230a4010921a088db800b00420e03122088112490ecf5c04020d04616007810e24c053004214254240c21a1410a060011280502306ac911046023802240ca290085c1180024001a202a8dcc1488800410142140000","miner":"0x2435c28cbbf8e5063c0bb416d1edf3e9fc442df9","mixHash":"0x7eb19021b6789c9214a61a7c5211f9f709611a01587b5503902af5c4734e2c8c","nonce":"0x0000000000000000","number":"0x2f60019","parentBeaconBlockRoot":"0x213d7270d4fc2ceb144b2136a8747359e8c76075bf9a9360477140a1d74c3358","parentHash":"0x83a52bd324aae46a72197d5d8839d80624aa3959c52d6096a5d5a4313bd55c22","receiptsRoot":"0x7bb4fb1e8421c1ad10aa2cedcbd8b0aca6eeaf530c3248ea07fc8a77be64ec4f","requestsHash":"0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","sha3Uncles":"0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347","size":"0xf35c","stateRoot":"0xf2d8a5ddf2d128b55bbe16b055bdbb8d92aeb54b6adbbd4dc56030d9cd1b320b","timestamp":"0x6b17780a","totalDifficulty":"0x182cd9fffffffffffffffffffffffffea9528a2","transactions":["0xb48f38bc41fb826c0c8e91b76d53ad5dbd244093dfc28ae666824a001c3232eb","0x1faebc0f5ae0a0a895c7a64c5d8c4dfcda9ec774cce045448c984d3c215565ca","0xbec9288bd3c6113c91968afd8c552dd22f4f6f039525d48fba1a9dc199160440","0x765ee1acebecf689c06d634a29e22a9e61cd09e1130877aa505e11aed7c096e7","0x3e90a7d158b6682c7013e1699ad51a7588fc49c7614ef124ba8848013ad2a3b7","0x007fd2e8a5762c148e451c4af682a0775675d5518255340dcad2ee400e09f2e2","0x8cfddeffeeaff4d737932621bb4573e157534159eb06b973ef9550aedee72df4","0x52d5f0339f4e97e063ea043e3cb843cb142561010b3a1e2565693520870708e0","0x015966cd7e12632bb66b701b35f639769b7fc4568032918f0136933f3a8dac11","0x6ad498fe12bf7efa7f37fa1bb709307234adfb248433007bb7adea1e19f36e10","0x1d613d7bd3b1cc21acf5019c66a2cd323100b02d9d36c4de0feeab24591577e4","0x1d3dcbc3ce80b3abb5a6d88a18062ec2090b02ae8f80ec3a31573ba64bdaabed","0x1d3714b98c8ee07757fe2469c5527b8ce9afa35351a52168be016554a2dd03c5","0x1cfea83e077bff7cb76d6a60805b45efd6db5cbec74446b027d46b71f83a1776","0x1b7a3625e0c35243e9273d8c47a79ebcfc6900e1dc36eec5908bf63bcddfc0dc","0x1958a9e219ee1facf83ed221818f02f6de022fd8de9776f178b373076260819d","0xe4c1cf29b94de5d605778f1c09df0f2afc7774a8901f19f4c74bbc197d76e09f","0x4bb3155928f1a7cf493070b3119b2d3841e9cd69e547a23dde4aa558c703a4ef","0x1d61656a57d6e6b518176306c8a55958c6bb8efb1dd3a3618e824ba56d704402","0x7128658c02bb2ad8b7a6aad4c197f9a158d748f40f7205807cb1f35ad465d924","0xe0a38a3db04106a3d150ad6e0bc0669632bc02e13ad985c6664714572836db9c","0xc9d6c98d392507fe6faae25029736077e4e25cb807027fd56772b461d92d2cca","0x4d43cdb5b7a6f6fe2e99ca50c9da3430f43a9fd0ba7e7e34465ac7af281db0aa","0x1ebd8d30dec9086be8fbc069926ed4bb60023bf01048126ecbe4985342ed359c","0x7de21e15bfab3b7846367154573f67287fd8ba0077d6ea687ac24667d6760ca5","0x1d45ed0bfe2bdfc4bdc5ce39aabc4761dff1fdc94ace700cd4b45d21c30310ba","0x1d3ce6243f7ec742a39513d728b1b7c2c779ac95c8e31ae29eca2e42a2e633d7","0x71c2b4bfb6752ddb5d248d9872aff5f307e4b631b03b6d91088246663a0a9919","0x1d5934c9c8ec901ac7e1434726ecfa887a3b51b87510c5b036016ab901fb2958","0x1d51dcebc6329c414d6bc8b153f6c11827ea2278a0893c601cb9882bfc19dd87","0x1cd00561d997f3f4c74af1d8fcb57a4c911cb9788330acd4eaf6029590e6e6c2","0x1c9f8cf0a92255aafd1a97a3edbdeb4bc6e3e151ae95a2a10a901472e852613a","0x1c8d15116725dd809439e6655af87dcae0f7d11e0f6b6592855f2fcb2d39a38b","0x1d37cbebfea49eef527e273539f8805746a3b21cb227b4a4a19d3f8bf2d14d28","0x1c60f41062173ad7bd59d0728fe9f8714ca0b158dcdf30ff223e3802fc647d13","0x89c83f15fde6b80a83a963b67e4a9be3cbe99fe6fb59fb5fd11c98ca71d5d7f5","0x3e4cded567508f9d637c2237ddf53f52a1106b817d1939d0b57d10d17ed92387","0x1ec30360521a48466009c758c587880b2ce242bcb5d25954aef5e3c3924cf92d","0xa6f972d3073fce86cab7fd29889f107ef1263745ee46cfe36925f2e3c652862c","0x2d1476826c69c418ea55475f4f040d3dfd75d8bd8f0239740e0ef320eb30baca","0x348c91f92f3d4f77e2989b753de2f09f148ff8ad1875408ef03742a4849cfddf","0xe38efa0c720204b48ce8e5a941a3bebfcde79370ef2b36f72f24445b8830e1a3","0x1c7abf83d79bb8e175252f00beabfaffd5f4cf0a3e9750ea0e09d9b1f9ac308a","0xa0ba2aded84c61805ae11007a43d6eebfc280948424cfdc119e393a138da59ef","0x5c80ea7a41efc91eff62cc3e73b77b4f02dbda21588059f4115b8f2a6a2f2424","0xef1675d0156a6976b09fc3f6afdda18e15007c64a6f4ff04c64b4793cf4281ae","0xe38bcef1d84ebfbc2b2e2d1b46d9199ea7d676433c0034d40aa16b69d177d53c","0x30a64cb05921d92174e997fe44d166a12b469ba2f0ace9dcbfe3be5a29d80bdf","0x054a613f324ecfa4708cdbe8dd33f929ab6c2b7d070ad4a655fa43d205c7c5b0","0xdf22fefdf39cdaac8c6bde919b59898492585025b3307a9d3823714b6a4d67c4","0x033845ffc4481e39c2bc541f4b05da23ec13696095e5330c38daaf7f50db7dec","0xf52abe56ab48beba16e13effd897dac391f6bddf2a85e08843afeb274021e965","0x69b4297c6e6ad8bb4ed7f50c207a261f418957ee5ce99257662710116459c9bb","0x45253734d4edd09aa732b050b14803493d5afdff81f925e5186d6896ff206704","0x7205c86c947759c6da740edba71d17db0d9d0aee2d1bc7626936ea8632f6e711","0xd3df9303971b8cb9dfc69d9cd8e48a2e22c2ced20d193e4d7976c4792a789c1a","0xb598513d9e84464f7a0179b0eb2622101b2e7cb1558cc4413f66305c4c1679a5","0x33bee9c0629c39bf13ac86e7f16b24f0bdcba947d7a15c576d9e0741abf4e09c","0xb251714ab9e68772956cd1d7f669245e9af4ee75f0c1770a1e008da1f8d6f281","0x71e70ed743672af08d17c7b7f61829122055e866350c2f6882ebe0461c4bc06e","0x0aa307432ee84f38a223b2f55230f67099330372aef4bd8111b7e48973869f3a","0x68fd42515ab1d51a3b1c10f7de22653d18c6dc85c57bce35b31e0939699a7b6b","0x05a492ee807227e976aed2b1ec8e8aa74911e6d3d89213526b41a8806a825a63","0xe9652fffccdb0bcd1e11657eefc60a24ea0be816902376a5566332129f0a47b8","0x7d4c4b9d9bb01cada88fd7e3c1b22b5dee759d3a81a5dac815391605fc4c671f","0x7a74030c467bbe3eb5c5838c66c4f2c57832a40248770c727ce5c9088ec1a163","0x383b7523e96df6de1c63f41279a7ca1550888de7ff3baf5fd879f30c9f2b51ac","0x9ba7ce8f8e82441dc672f21d8640dddfa50342e40d3932989fdfe84112453eb1","0x5f9529dd09af862db71f50cce14a2e08919064e0b173c9a35c1724b837c83d51","0x483f4b7f488e766c6128e9416e94e9b1c1f77d4e1a7b6c74b9fa9337459af2bf","0x124e854d4392c4419ff2050dac79270ad82ff8221b0599efc413ab06332dc01a","0x0846c446b723a2f4a161fb4c57ed39af2e41b75c9ac8cbed3bfe9156fec6db67","0x0776ea92552dc03def992abeb10c2d7c41f316ea2c1b1dd9ceea4ed3f50af0de","0x035114d678721946021d47133767edcc85f80761d239087317a0414c3c9af470","0x2e10c4f519b1663226638cdaae6732a1b2faf3bc57f0768d74b4bf62206d7a6f","0xad3bcf5d482d8dcd53652bc0854c96542fdb9873b9f5299983d12a9e409683ba","0xf7eeea49416cd10a3e72d339401ce4bf8ea4e116a9c0e8f74825339b13eb51ea","0x5967de64cb8a93e98b09e1a20f9b70a02c7f50bc14598d95451ac2a47b282512","0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","0xf94daddd275946a7503ba10bff807b316bedc30b2626687aab0489a6cdfebb89","0x5dc51017e7c6a64e42bb6fee3e4e6890a5193dadc27b1e6ed10d27c92f4c3cb0","0xc4d1313805f1766691a71017e1b94849df8841c607c968ebeef3d9fd3c551d03"],"transactionsRoot":"0xb6f337a780f9fae9b27f6bf3322158d270b1f62d59576bf8c7d7e4f4107a25a4","uncles":[],"withdrawals":[{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113cb5","index":"0x9bced8e","validatorIndex":"0x25e9c"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113d80","index":"0x9bced8f","validatorIndex":"0x25e9d"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113ca3","index":"0x9bced90","validatorIndex":"0x25e9e"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113702","index":"0x9bced91","validatorIndex":"0x25e9f"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113d5f","index":"0x9bced92","validatorIndex":"0x25ea0"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113d77","index":"0x9bced93","validatorIndex":"0x25ea1"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x114a44","index":"0x9bced94","validatorIndex":"0x25ea2"},{"address":"0xd4005e47501f6938006cd6ea7ce22cff9ef67a70","amount":"0x113d0d","index":"0x9bced95","validatorIndex":"0x25ea3"}],"withdrawalsRoot":"0x8985780767716eef9220fe02caffe0274f9ee27464c204d7298dc02279ffdeb7"},"id":
+        0}
+
+        '
+    headers:
+      CF-RAY:
+      - a66afd44c8f278bb-TXL
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 08 Dec 2026 10:12:01 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CuSsomiCi1SnB%2BrG4CzzrVnFYS5SvuX9BWs3oItz3XgY15%2FjiZCppsEPr3b4OMMLqPoxmUD%2FEQrfKhexItePlB7T04DRthhrSblvOxcVl82qoJ%2F%2FDwvbG83xMhR0cD0AjA7sHO5zxhOwTx404Gcdmw%3D%3D"}]}'
+      Server:
+      - cloudflare
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '8479'
+      strict-transport-security:
+      - max-age=31536000; includeSubDomains
+      vary:
+      - accept-encoding
+      x-credits-remaining:
+      - '99080'
+      x-ratelimit-limit:
+      - '5'
+      x-ratelimit-remaining:
+      - '3'
+      x-ratelimit-reset:
+      - '584'
+      x-request-id:
+      - 5d546864601f5e0b24784e51e39ae2ec
+    status:
+      code: 200
+      message: OK
+- request:
+    body: '{"id": 0, "jsonrpc": "2.0", "method": "eth_getTransactionReceipt", "params":
+      ["0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57"]}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '148'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - rotki/1.44.4.dev62+g9d777e9aa5
+    method: POST
+    uri: https://api.blockscout.com/100/json-rpc
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","result": {"blockHash":"0xd5b13f63bad08e95cc461b32bb533aea4c484479da2a74805d097f9b79dae30b","blockNumber":"0x2f60019","contractAddress":null,"cumulativeGasUsed":"0xe655f3","effectiveGasPrice":"0x8d","from":"0xb05d3bace325a7b6ca297c0367a34726021718ef","gasUsed":"0x2d314","logs":[{"address":"0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6","blockHash":"0xd5b13f63bad08e95cc461b32bb533aea4c484479da2a74805d097f9b79dae30b","blockNumber":"0x2f60019","data":"0x000000000000000000000000b05d3bace325a7b6ca297c0367a34726021718ef00000000000000000000000000000000000000000000000e956d3ad46813000000000000000000000000000000000000000000000000000000000000000016dd0000000000000000000000006b175474e89094c44da98b954eedeac495271d0f","logIndex":"0xeb","removed":false,"topics":["0xe1e0bc4a1db39a361e3589cae613d7b4862e1f9114dd3ff12ff45be395046968"],"transactionHash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","transactionIndex":"0x4e"},{"address":"0xbae4ebbf42815bb9bc3720267ea4496277d60db8","blockHash":"0xd5b13f63bad08e95cc461b32bb533aea4c484479da2a74805d097f9b79dae30b","blockNumber":"0x2f60019","data":"0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000aaa4000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000007301cfa0e1756b71869e93d4e4dca5c7d0eb0aa60000000000000000000000004aa42145aa6ebf72e164c9bbc74fbd37880450160000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000001c00000000000000000000000000000000000000000000000000000000000000054b05d3bace325a7b6ca297c0367a34726021718ef00000000000000000000000000000000000000000000000e956d3ad46813000000000000000000000000000000000000000000000000000000000000000016dd0000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000a3bc83d557e3f2ddff4d44966a96397760159d8b00000000000000000000000000000000000000000000000000000000000000010000000000000000000000007606e9d8655e48159e7bec8541c2e71a7aa3e418","logIndex":"0xec","removed":false,"topics":["0x218247aabc759e65b5bb92ccc074f9d62cd187259f2a0984c3c9cf91f67ff7cf","0x88ee0f2ce89c1cb4308e075894a55157b65deaefa2fa95538d89ceb95fac86f2"],"transactionHash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","transactionIndex":"0x4e"}],"logsBloom":"0x00000000000000000000000000000000000000000000000000000000000040000000020000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000200000000000000000400000000000000010000000400000000000000000101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000200000000000000000000000100000000000000000800000008000000000080000000000000000","status":"0x1","to":"0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6","transactionHash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","transactionIndex":"0x4e","type":"0x2"},"id":
+        0}
+
+        '
+    headers:
+      CF-RAY:
+      - a66afd4569b0aca4-TXL
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 08 Dec 2026 10:12:01 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hT75L5NZsUyKJFIzMoTJte8mmrxyPeFIYO5Sv40VZ%2F72B5K9SblavOerYF1izWQQvzr%2FB5ugzyyJIaRl4MHNABnS5iLCGF9icn3K3al%2B%2Fxewi8nghv%2FtmboPVdg0V1cjrYpdtiqqseqoDupdwEL0Zw%3D%3D"}]}'
+      Server:
+      - cloudflare
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '3246'
+      strict-transport-security:
+      - max-age=31536000; includeSubDomains
+      vary:
+      - accept-encoding
+      x-credits-remaining:
+      - '99060'
+      x-ratelimit-limit:
+      - '5'
+      x-ratelimit-remaining:
+      - '2'
+      x-ratelimit-reset:
+      - '473'
+      x-request-id:
+      - a348f068f8be7ebe0fc97d22e24f3e43
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev62+g9d777e9aa5
+    method: GET
+    uri: https://api.blockscout.com/100/api?action=txlistinternal&module=account&sort=asc&txhash=0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57
+  response:
+    body:
+      string: '{"message":"OK","result":[{"blockNumber":"49676313","callType":"delegatecall","contractAddress":"","errCode":"","from":"0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6","gas":"161830","gasUsed":"159072","index":"1","input":"0x","isError":"0","timeStamp":"1796700170","to":"0xe6998b0c03d3cb9ee8c04f266e573c7fa8782846","transactionHash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","type":"call","value":"269021744000000000000"},{"blockNumber":"49676313","callType":"call","contractAddress":"","errCode":"","from":"0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6","gas":"2300","gasUsed":"0","index":"4","input":"0x","isError":"0","timeStamp":"1796700170","to":"0x0000000000000000000000000000000000000000","transactionHash":"0xf46484a50e3b4e7daa2b631b5bd6b9de3a9f49f3f340f6effe1d6b9731c83e57","type":"call","value":"269021744000000000000"}],"status":"1"}'
+    headers:
+      CF-RAY:
+      - a66afd468d181550-TXL
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 08 Dec 2026 10:12:01 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xnF3PDw6Af00bSukJm%2F9rcEuWCDUcR17Jdrn6B0i%2BHDhbuR5wgCUkq62Bqu1BkVbxmuVOz5g1DetSVqHOeRn5ZApYR6ImNaFTgyfJjez%2BebhfGepsoveKNS8n7Mg1MSqcd5p5GVWRIZlpznMy4QwQA%3D%3D"}]}'
+      Server:
+      - cloudflare
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '865'
+      strict-transport-security:
+      - max-age=31536000; includeSubDomains
+      vary:
+      - accept-encoding
+      x-credits-remaining:
+      - '99040'
+      x-ratelimit-limit:
+      - '5'
+      x-ratelimit-remaining:
+      - '1'
+      x-ratelimit-reset:
+      - '300'
+      x-request-id:
+      - 897cf33e4f799768d5557497c2d16776
+    status:
+      code: 200
+      message: OK
+version: 1
