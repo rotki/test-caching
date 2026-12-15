@@ -1,0 +1,192 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getTransactionByHash&chainid=1&module=proxy&txhash=0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"blockHash":"0x781375b6d5a9d0d0be9139fcca15b578e255fccd241ed24d96cd4add18934b22","blockNumber":"0x89553d","blockTimestamp":"0x5ddc2f50","from":"0x0087c5900b9bbc051b5f6299f5bce92383273b28","gas":"0xf974","gasPrice":"0x3b9aca000","hash":"0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329","input":"0xf39b5b9b0000000000000000000000000000000000000000000000db23bef02aa90d7ff3000000000000000000000000000000000000000000000000000000005ddc3062","nonce":"0x17a5","to":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","transactionIndex":"0x19","value":"0x4ff4b6c9de6d5125","type":"0x0","chainId":"0x1","v":"0x25","r":"0x920ce976d2197f5b76202e4a92662da03433ec7aff06856f40ce7f9ef69c0e8b","s":"0x17b5de364cc5f69c368cd3157e6a7e8f942fb4f79a8c04b0fce82bfead196125"}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:21 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '797'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getBlockByNumber&boolean=false&chainid=1&module=proxy&tag=0x89553d
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"difficulty":"0x8c74d03362510","extraData":"0x5050594520737061726b706f6f6c2d6574682d636e2d687a33","gasLimit":"0x986857","gasUsed":"0x982bfe","hash":"0x781375b6d5a9d0d0be9139fcca15b578e255fccd241ed24d96cd4add18934b22","logsBloom":"0x400e10a22812a169001200900448081c258030c8202404200a0045c821a691f5800a300540812000089abb1210020344d23ca112cc04c0150802488100742621208001008e0033954c028808040080a60203c30c024402494048c024a0c400403292290c8a00000403482311005c2c58141472b2241004003038007749822221840a414fd5c0881a364098cca58516730af041055148003701008406021128cd620c28042858a0a0a1a700b00040f80082020864c4180a14024610a11ac850301010012339802121200230701608285eae020b8a401081124828126301a46000621024051003004a08a21000282280c00405814ec1360054cc0394a40112091c","miner":"0x5a0b54d5dc17e0aadc383d2db43b0a0d3e029c4c","mixHash":"0x0b21e985b2885219a222462a07358c179a97d1b32bb593d749daef3b4c303fe5","nonce":"0x42f756f80fdc4741","number":"0x89553d","parentHash":"0x55238ecfdfdcddc66c5ec7e1cadfe4d1163d5cb80b059ed3ab0c17af17c63843","receiptsRoot":"0x14b8958b516174f2807761677ac16f19a1b690616cd906aeea1e8a19aef3d5a6","sha3Uncles":"0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347","size":"0x4908","stateRoot":"0x141760fe2ddd2c2d472c1ce2a077e75d7d0de7d5e8eb809a9d15aef613bb891b","timestamp":"0x5ddc2f50","transactions":["0xc83457adadeaf03bf0fe53587949fc99de58d742badb94333a21acd2fdfee25c","0x8ab5c15f442d96bba2e31006dffc7f4cb5eb68c30487d1ee290d3d5b244898b8","0x5486bbeedef445550c45f19a006294e4baffd4aaa29e07b923aaf906f12f5c3c","0x1fe3a838f76739743435c76c3542c7afcbd75b6f2f5bdb3a4397f50a43e9418f","0x81efc73cd0ca672527d3e31dcdbe3a333c8a30cdf6610449f8e0db8a9a147e9a","0xa97acf7850c1c8d906277f8f9ef621fbe114b8b5348f830454187dffe9b8cdb7","0x1a28fcbff1f1477e4bbdcf0168e4480887728cad854d4c7e086c8921e9e4f8b9","0xd2741ead59f70075acf88ef0b691604386b2b71ad09c63f27d2f7e38dec7b990","0xa9a0e92f0fe3b8f6cff3205ff819dcb31f8218fd884dfa6fdab183949c343cb0","0xf6e4df1b4ed5748da1c67936535e53e028a6bdcdd57fb18f4b930318a5464b2a","0xd3e7c196c6c0734198017e813623600fab3e015a3584a429c5162f2b935566d3","0xc38e198b2571606616b557df01d1de62f11a1c198fa06e9dc20ba0c7b5f71e22","0xc758dc31ebb9b8f83d3c5e87038e81ef533ef8c5c9890a47deaec1d01e0702ca","0x6783e07ae099815260de61bcd8d6c47ff6288467a33ad556be15ae720a0acc48","0xcdc19ec0796e93494ace7ceb5247fc7e6196de66a85a2550ea2578969ef27ae0","0x6c571ecf88cdc4d5e69780151583cd737795e1cfb62850113b80e08ddf1acf45","0x4bbecbb0ff30d1b4ddc2c1e5e39d9938196201753f768a5f756b7522aa54aa96","0x2e6fda943054a7952a3ed7d8576cb986d04faf8c321dd8155acae5be13c48ebd","0x363d5e98ebef6116674b1ef95a70801df27d739b1cf0502a1eb425c74c8bd523","0x5bb61cc4d995e9b8c3e9bf3e236a71d67f5f744abe85df185aac45042d8205e7","0x03f6a5dd328ef8ef36ba2dfa61c5a77385f93f71fcc5e1740eaf1b361daefe27","0x3d396f1aa66e7b505287904991bcf4f340b046c9332b7ab7bf44cb7a167797b1","0x5f5f9e7925e56e78e042091d8fe76bd0a7088a27c7202e1fdbf61b42ab293a45","0xac88472ff873a0e1e1c07c54a3e5e574806d353a345ab9854952e91a9a1c7726","0x42a3fc39caf289eae4850b24c95019cb1652bba3980634a7cf62307459b7c0af","0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329","0xdbe99445ce37310fdc241fe3e7483f4367eb4bf35a49dba20054aef5710b07b1","0x119c64dbfcc48c8ffa603d8a24dfbc47c78cc401577a88d0b7591894217e2383","0x84c514f5d8bf9de6888e9fba6c30b35227d959cfa07c670ac703914ef72b4ee2","0xab4d7950d8ec70d74d83fd65fc123c42039238180cdeabfa55a37dcd9d6a2bf1","0x046ae2ccde66452028f1a4ea7cca6fd8c57636d6196ab9b9bce43644400ca606","0x725a4f4b0c58b154b79b2a24cb614a5b1f6c7e1a17f2a14fa5412e650406b0a1","0xe28f1faf5db3c5ae3869e273a9b7287c10b7afedd21ef7fa74043fa35e24f72c","0xac99284fbe4af670fa2937df9e5ad6d2165b2c581057a393c0e24bbd336f8cbd","0x021b77924b293a38817ecb87b66ba1a1477270b868f1c09bfe8a9747e2e2d291","0xd88913999dedcfd9c41b6e34ceb928ba7f7234b38e6437873c961673d8742070","0xdd66a6a3813bff180debb520907deaa1a6de702b420b8127dcd4ee3aa4bfc95b","0xe607ec85db043a81789cc6884110f5dcaa09b39a839c5821afa9719b56622fdd","0x088b7024a8f7811fa739a1cc2bd49cc2b5d454f27a0ee1dbfe05637431ba4f2e","0x8aa30b975c05a57b7540494f3c94574b3cd6ea35834d8deb57b19a4c81a68cef","0xbf59a075e14ed32de11dcfc822b0fec5635061603c8e4dc5cb1ed24372c17994","0x099d4f02250bff6ebdefab23a529c3c21e8cd09b51d9d39b4af488894c38dae3","0x71e855cfbfb0d1a14c6a4e7da0d91b9df830f7e81fbaed8c151d6c6f97ac9e29","0x77542c3e94917f217c0120f1c08935470272b34b77c0a5b5100b035e48929f10","0xd242a7494ce57c9d98bc950b026615644c79b71a2313ba216f2c53b5ccf10df1","0x430a5d2e86cf84298c7405c217ac400ad3662a9702806bfd0822ef77b515d0b7","0x9cae950a533d32c744132df103920943c2653d61da3143785a51f4c2f394a2d2","0x5e4dbeb2c9e6fb13ae79a8a9177b2179a38a4daa59cb1e8d12f4cea59fafe485","0x6cc88d7c29f6e589a70e1fe355e565193fa6e61800ee5177d3dc61e3bf9fdc3f","0xfb2ececbe57149db501ad7fba303bb530deccca03f101019ba8eb80e53eb4c94","0x11718cdfe068a9f297750246f13514093e36df9c8cb9b58529e611313525a082","0x90a54fd7cf35addefda24d29f69143e867d82bef450752ddbb0ef6230b586220","0x780ec15a2fe6a03983f3e9e910b7cfdd3800e514cd7ad93d84d38820c97f5972","0x79d5cfc451dae88a6002a22a2b52dd15ca98e21c4173d611606411a322d09a89","0xc15e247df9fa24d412facdc1b65c40f68ef331da20d42f9e6b58b0c47b779496","0x18bf1d82b929366155156795afebd796aa81fd53aca4aae45662605ea2002335","0xc8fa9b58b1a59ec7700451b8499a72f14bde43b9e68fb46263da52579d876f74","0x7fbd4aed208e621ab9edfbc425b39fcca9b5c917afd95cb741b63fb44c640be3","0x5c89d019d243c43c707d9b3c6a79173de51c0362b2963ff60e8e1d1943faf594","0xf2da85d5498490f60f72400bb4e6f8da54a935ca3d46a50afba533cee7c1ec62","0x7a3e125c46ab1622b01a98e1f0f2af9aacdedaa4ec478d89a080629a2ea2e81d","0x0eecd703efd68d87c0255185c4ca2efcc5049e709ed721ce525103035ec646d7","0xbccc54c6a382e29d6c8924854d1f19fab677022d42cd7f94b733ca8169046857","0x3bb1996bd5749b8bc335fa7b6809ec5d30237e4418ac9183b2a371ccc8b3ac50","0xfc62852ff3c4decd8c5fae60e375c1e7d7ef404d71bf0381a6ef4b701a0666da","0xb2cff5cf90141e5ff285b4bb1b4f74a21c8b29ac959a5f4e44a846fdfc555444","0x2933cb5459115e2ab71a100ce0fe810ea5a109111001456a28c298f03bb00faa","0x466a7948305f65e49dd51e078dce2062691ff3b819d7685b6574dc75895f8ce9","0x0d86620345df98d3e7825e3f907a3c8c91db312bc2cc9733fb56d5667179d1c0","0x6086c6eeb504f2bbbeedc0a397b39e711a3bc3c442f357fe917ce0108726bfc1","0x743a8416a50c90d453729c7cac850302379883c8a068be77fc91938eb11a753a","0xb871e611af688a19ac98e7ee37be96a4993aeaf8e151103ef5a445490050fa73","0x2a13b11efb0ad3d0f9e78eb556de7209dfe06ed6e059dcdbe147e0dde8eb0904","0xd86a2b3510dd465ec9bfece5367a89850435c8c60eb1c96d6192180a2f0143ec","0x2ee92675fd9644a6e37e9cb602034863d2d2b334e01b486d8f16c228bbb7eea9","0xc8031426cdbc82d967cddf04469abde3beb6cc007c1604f84df914deedbaa61b","0x9484a61e8c06ccd4537afffe83b73fa0f758d5b0543d3c680a0b6b5984eecb30","0x2c6fa9a81578804a20a777829f91cc4573bfcbd1d9fa7666ba325cff17eb6631","0x78aaa0703e06980a27f73a0c3d79094e6745566d0a401bb12d4650de0b08cb68","0x1daa27e7149c34214be4eaddf2f11d30e8a72985776e7924870776e4d326f348","0xfbc1d8082b3ec8b0a9d06242d8f5ea4735037be144b56031f97a288a3aab2e8c","0x826267f4105f90dcd822708b8eafa558ac0929a3371c039404fa8326e7a59781","0x175cd4fe0b95d0ad883db474eb5204ddc67ce9c0a7272379e9362deeb3e26d62","0xe4995f20fe9d934419075e05c3f16d562e9b4f2cc84773d62602f1cbdab00e3f","0xf7e3da32c071af9c294dd0e307ffd2cd0d042f2d83de63f984eb63fa87f762f5","0x9eee94bb0f3821e7a8ad5f050a6fc2e048683d5fc6958625a7d77f1b555844f1","0xbc26896d633a13b45fb2200f831a0585be25a7e185c7b3d84d7b9b5cec72e6cf","0x87a6e84fad487cb576073e5757c54d972b82dce26ab9e568f9b17bebe993d39d","0x3aa859ce1c05a10f6de066640dcad1534c0904f1e3a1ba67b6252a580a1005c8","0xeac782717aa2791d7b01026f6e84e920c9321ac05257ce3549fc9c5737b16745","0xad3d3a3e3881b8a0bc80a017c44ba5df0168c3f5cac7a7d85d18b1ab4c62cde8","0xccc0f7f4b537bd31c3d9c4c5628a01e50390e7de7d6a06307045cb3a011eff52","0x558d0980b60d95842b5d9e072793b4bca4fb8ea62bbaf7b436d01ed112b7a85b","0xde0ea08f4a3d120f7c191fe8dbbd0a4e55276d2be3ef054f42bedde2191caef1","0x55ba5c0be0cd086618fac957e6ed31155674f0a8e0e982af8f9e1f68df0fbfc3","0x01c3ddc787d68744d75ecd40e8d29c1fd3026d170e6d887cdcc065ec2e922b24","0x15e00220ea33ec7d5054238071989ff221801951bf88633b313a47d95e530baf","0x1d95699ec2557b37ba3a18b5d5f09a34692ea81cf0713a9d8f75adcc81a49c8c","0x645b4a88b2493976e0a923c9aaa5939ce53afd7aabc32ad3d2fc0f412d8cf5e5","0x3476b94d8a781c7bcd8ff629226abe31ff74c7919819a613e404909b5894bdcd"],"transactionsRoot":"0x14ef716eea282ac59fb2c81d65bae7599f0e7028768cb1c39df8e430bc4ccd0f","uncles":[]}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:22 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '8350'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getTransactionReceipt&chainid=1&module=proxy&txhash=0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"blockHash":"0x781375b6d5a9d0d0be9139fcca15b578e255fccd241ed24d96cd4add18934b22","blockNumber":"0x89553d","contractAddress":null,"cumulativeGasUsed":"0x2ae4d0","effectiveGasPrice":"0x3b9aca000","from":"0x0087c5900b9bbc051b5f6299f5bce92383273b28","gasUsed":"0xb5ff","logs":[{"address":"0x0d8775f648430679a709e98d2b0cb6250d2887ef","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x0000000000000000000000002e642b8d59b45a1d8c5aef716a84ff44ea665914","0x0000000000000000000000000087c5900b9bbc051b5f6299f5bce92383273b28"],"data":"0x0000000000000000000000000000000000000000000000db9644a5bd48141a94","blockNumber":"0x89553d","transactionHash":"0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329","transactionIndex":"0x19","blockHash":"0x781375b6d5a9d0d0be9139fcca15b578e255fccd241ed24d96cd4add18934b22","blockTimestamp":"0x5ddc2f50","logIndex":"0x3a","removed":false},{"address":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","topics":["0xcd60aa75dea3072fbc07ae6d7d856b5dc5f4eee88854f5b4abf7b680ef8bc50f","0x0000000000000000000000000087c5900b9bbc051b5f6299f5bce92383273b28","0x0000000000000000000000000000000000000000000000004ff4b6c9de6d5125","0x0000000000000000000000000000000000000000000000db9644a5bd48141a94"],"data":"0x","blockNumber":"0x89553d","transactionHash":"0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329","transactionIndex":"0x19","blockHash":"0x781375b6d5a9d0d0be9139fcca15b578e255fccd241ed24d96cd4add18934b22","blockTimestamp":"0x5ddc2f50","logIndex":"0x3b","removed":false}],"logsBloom":"0x00000000000000000000000000000000008000000000000000000000000000000000000000000000000080000000000000000000400000000002000000000400008000000200000000008008000000000000000000000000000000000000000000000000000000000000000000000000040000020000000000200010000002000000000000000000000080000401000000000100000000000000000200000000000020000000000000000000000000000000000000100000000000000000000000100002000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000","status":"0x1","to":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","transactionHash":"0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329","transactionIndex":"0x19","type":"0x0"}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:22 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '2303'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=txlistinternal&chainid=1&module=account&offset=1000&page=1&sort=asc&txhash=0xb75f9c39cd1ccbd3ef0531471c84406e6b98c63cd1eac0135edcb70abe4f1329
+  response:
+    body:
+      string: '{"status":"0","message":"No transactions found","result":[]}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:23 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '60'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+version: 1

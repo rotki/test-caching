@@ -1,0 +1,192 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getTransactionByHash&chainid=1&module=proxy&txhash=0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockNumber":"0x8958cc","blockTimestamp":"0x5ddc6580","from":"0x08c2828ec23eaa2434861cedf8469572c2fd2ea7","gas":"0x18856","gasPrice":"0x218711a00","hash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","input":"0xddf7e1a7000000000000000000000000000000000000000000000005729ea36f163b9ee100000000000000000000000000000000000000000000000480f61dedf8a23fef0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000005ddc68d70000000000000000000000001f573d6fb3f13d689ff844b4ce37794d79a7ff1c","nonce":"0x1f4","to":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","transactionIndex":"0x2e","value":"0x0","type":"0x0","chainId":"0x1","v":"0x26","r":"0x369ba5c20d2aee814942d05f716a4268ee5fca8ba14ded265e06fb965023c493","s":"0x679a156bbae8d9347352a054126691aa59336628984de287ffaa3c4b4fd437b0"}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:24 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '974'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getBlockByNumber&boolean=false&chainid=1&module=proxy&tag=0x8958cc
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"difficulty":"0x8c4cd176ead65","extraData":"0x7070796520e4b883e5bda9e7a59ee4bb99e9b1bc4e5ce21c","gasLimit":"0x989677","gasUsed":"0x985509","hash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","logsBloom":"0x20411001045a10200043101400440604048022c8a0008110080040000400410a502c8e01052001022022202200890102120840000c0804820228c25100204810320240002a300404080490080000110202002006004100180002d42482402000001081000a84040008001000408008001c0a22a200384d402121033008001290a400020043810612892c802a84000011e0a5014145843a300100108308b008409204a84020c82c102888028040100420020208106101784000412a8100840201000030262200220000081110002254241800100813101014080202a200c02c01a010240000004148000000000003142041200881411101400428240800804115","miner":"0x829bd824b016326a401d083b33d092293333a830","mixHash":"0x67d1268730c793624cf80d34e1107538683df46cae3805034653e4ee54cc8333","nonce":"0x4d62da64172826d5","number":"0x8958cc","parentHash":"0x7ed44a26ef901be9816e4f9271badf5a81a5310441ed2d22efbbf9e409f7b998","receiptsRoot":"0x2cf63a267939fdc7da0cebb519b9fad257cbab4a801dd409fe47f4bb431e74d7","sha3Uncles":"0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347","size":"0x8d46","stateRoot":"0x986a0fb49e40383fb7a1fdffc42e171ab1594fb5e341422ec76d56d2aeb0ec30","timestamp":"0x5ddc6580","transactions":["0x0dae4aad0a7df9811f45f46c7390a438650b64df4e6362f6af96b065e9792bbb","0x39222e31e330a04b7a1a9b17fa18cfc8186bccce4c82fa6331822bca2360f9c7","0x290fec98dadd8c1147df3b9abd3c49cd40b3abb5a24520640539b4f2f20c06fd","0x9cd68b1450dc8e271e4d689ff3cbb041721795db78c9543084647a6ce30b5f79","0xdf9df7d5d3c383e78762dd55b854036cb3c1d651f092b9cb79bbbcf0abbbc0a7","0xf27d3f30561877ea3290585a28b832518f9488a92ee6ca0e51b544eb2f37b124","0x5831e4bb50a23f7a9a0ecf0865c9099552a92f4d9cb7f2551fbff2475535c808","0xb1ab2fb7efe3ea62320d139023eff2b5a0a476d933aca175bbc671cc608ede8d","0xddcb659bb5486052dbf25c6b3b4a7e84e542057877610544ada71a4a089e2f55","0x44dbb298f3629b6c1a3a9eba00f2b4eff8e6000b50efd95003979273bfb89c25","0xafc52f7397c201fd761f4f984ac50fe01f3ab6177d0a1f6ff866335a31b00fb1","0x0ea9acfdcdd08744fe2176107288ed7327b7c45ac3be4b6c122814c801c68fd5","0x3752f24b3b915ad93f033bff9e3eff6528e610c80b8964fb731c616acb76e535","0x6e0528a5abd5163bc35cb3cf585c9408461262e2e87483d30633a4476838b125","0x42e37b224b441df076c4e2b4b650075fd1a6c130f0b55e7a922a6059b9141897","0x94fe1904d54b67fa6e5997773dd4d1f344345980d9e6fecb4a0b474b95f46659","0x9a6af4d480bc2addca6d497546ac37b96e0d7b74bab51f082c46df2eec04ff49","0xa885f4d70211d33523c954262d7f88e6f4915038de4dab86da259ba43d2eae1f","0x33343a542d1682cb543f72c9e36b008fc7ab8d549b3f299422b018eb970f9f69","0x3978aad959db8913808a4de97095a8d7d0620abef7d48e349b16902f2e5179e5","0x78376a0933b0cdfcb2174e81d26bbaf6f3034fe7cb26ad5a271e66e6ddb718a2","0x668d997e5ffc5e1619ffbb36c677abd69b0198b89b429b7821aa872b16b490cc","0xc09317b79d4ee94c03c51261e008ae4db0bf5918068e444c40b983efc52b2b28","0x58da9768f59ec03197c63cc43708cd609e9a107652a4d05f28fd4a178b9f7b6a","0x4a577a0634f3fb258add827ccee00595e6ca8b7311d594acfa348ca615f772fa","0xd86dbf013b8b5e1e822dc35d67434a0b8e47960996ecbb9372de1df4f8cf7aaf","0x4a39d01d9317567fa1b0990d38a361bcbe30cc06ab2c4d3905e41a76822aabb2","0x342c32317dadb6a35de3984bdeaffd01fc16eb638a824d458f6aa502be74e87c","0x6bfc1efd83afa94f1daa45c5f0d4a6ee1739165c2c2716fe449441299a0fe516","0x88f34f23848508b382bd8c07ce7b702c32d7a02cef2b7beb3e9d970fce40859e","0x8fbf68cf138c8e7be477aedd101b83285a5a02bf7c0392b91a4b546c02f04e2e","0xc05b92f1b54c371a21e7ecae3a11dbbf3f5d84a9c1d2bb390bed0bbf25a95a55","0xfa6f9ed032096c7373b48af37d66a72905e00a7cc8a875fdff9ad0cd7427d30d","0xc1d24e19d0226d1e1cb87b4ccbecc9b158f8c11d5edc7ada95471029537470ae","0xf860f6286d618bbce068dce89c0db01c99c6baf8abedf1cd93d18a85a038b848","0x820fe9259282c666a39e997ebbd58225405f9a8efb664d7101efea1614cab5d3","0x07a7b0435cc00cc45a80669f5a17be7eb7d1f4d2af7fbaa778ca6783f673aa46","0x1a42e4bb57bc8e5aaff57efe614cb35ecec127fa90945002982c6e786cad0c31","0xec65c0498d4e0526908bded4586ea04cf0121c5600b7c3028d7c703154f30179","0x73750d2f650235a8ed4ce25c55ca50ff3928767c33a05a4f6599a26a36145a64","0xda9045988abc602cd81799d3743fb11719fab63a5b955491263be6fe4a2834f6","0xfa36965000ec82c08a9832b71bff771356ecb5734b315d63d5250d304ad007ab","0x59bd15269755094eed984692ecfc4374d26aa6d96c1343949a15ffb670e397b6","0x216c81fe499cd6a8be339a26deadb864a489730cf91900b850b1db8cde4b8372","0xc43203be0d6419b4c6a47e7d7e7d2e9fc230bb4e08d333a99e19a47aa73da673","0x746a2db36834161ce09f8ac81c1eeb18723a2ccea245cd41f963017031980343","0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","0x03109302b312cea76de3e78e8b3e201c3c1d9959e8acb52274679c3c3a8e7ff4","0x49d9b3910511baebe49ec214daf0e92ebc23786ed678185f27bb153637b1d146","0xcb0ceb97a2c9f01b37e6d827274352a967944bf7c7ee4536ebfbb40a0623bdbc","0x4dfc02aab63822f89e6d886b73ab3eefc8d51a9f3348c5ebe0655972e7e17f3c","0x5bdcd3ae1b2851e291f7e0096a9c21d1907947fd1c268a5754117c0ef39b2eb1","0x47431ffcde2319aeaba14d712c0bec47b90a50cb5fa00d424efa3fb7be43a754","0xe4737a5fc9de9d52c8aa7ebcb5906e7d57f3c394140a295b3e84ba1eb5447c2b","0x15bc9b36ca1ebb94db8d94ca0167051074be267a6f9c553ae86c6ebc8e48bc51","0x9b11cff773a6bd18c7ff2fcbf41ef5afb34593aa571c865cee65c17e2ac57467","0xf3eb82950951604d17d8cb9fc15943ca02e0cd36adde0e2d5534f385180a4acf","0x5a36f043cadbb7b1eb40e2514345847d1b00b21e15fec7e64e4bf13bcd1f4ac6"],"transactionsRoot":"0xe25aa1518ada1ed40e42409c57398845caa8015a7abad606f23b5825aeb7c763","uncles":[]}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:24 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '5450'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_getTransactionReceipt&chainid=1&module=proxy&txhash=0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":{"blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockNumber":"0x8958cc","contractAddress":null,"cumulativeGasUsed":"0x8f13cb","effectiveGasPrice":"0x218711a00","from":"0x08c2828ec23eaa2434861cedf8469572c2fd2ea7","gasUsed":"0x160c2","logs":[{"address":"0x0d8775f648430679a709e98d2b0cb6250d2887ef","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x00000000000000000000000008c2828ec23eaa2434861cedf8469572c2fd2ea7","0x0000000000000000000000002e642b8d59b45a1d8c5aef716a84ff44ea665914"],"data":"0x000000000000000000000000000000000000000000000005729ea36f163b9ee1","blockNumber":"0x8958cc","transactionHash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","transactionIndex":"0x2e","blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockTimestamp":"0x5ddc6580","logIndex":"0x35","removed":false},{"address":"0x1f573d6fb3f13d689ff844b4ce37794d79a7ff1c","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x00000000000000000000000087d80dbd37e551f58680b4217b23af6a752da83f","0x00000000000000000000000008c2828ec23eaa2434861cedf8469572c2fd2ea7"],"data":"0x000000000000000000000000000000000000000000000004821d920b2a98aca6","blockNumber":"0x8958cc","transactionHash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","transactionIndex":"0x2e","blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockTimestamp":"0x5ddc6580","logIndex":"0x36","removed":false},{"address":"0x87d80dbd37e551f58680b4217b23af6a752da83f","topics":["0xcd60aa75dea3072fbc07ae6d7d856b5dc5f4eee88854f5b4abf7b680ef8bc50f","0x0000000000000000000000002e642b8d59b45a1d8c5aef716a84ff44ea665914","0x00000000000000000000000000000000000000000000000001f7430ab637409f","0x000000000000000000000000000000000000000000000004821d920b2a98aca6"],"data":"0x","blockNumber":"0x8958cc","transactionHash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","transactionIndex":"0x2e","blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockTimestamp":"0x5ddc6580","logIndex":"0x37","removed":false},{"address":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","topics":["0x7f4091b46c33e918a0f3aa42307641d17bb67029427a5369e54b353984238705","0x00000000000000000000000008c2828ec23eaa2434861cedf8469572c2fd2ea7","0x000000000000000000000000000000000000000000000005729ea36f163b9ee1","0x00000000000000000000000000000000000000000000000001f7430ab637409f"],"data":"0x","blockNumber":"0x8958cc","transactionHash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","transactionIndex":"0x2e","blockHash":"0x0aaf44e4d84a5ad949d6a67f67d63a374767499eadea2a3a2d283ca5627afffc","blockTimestamp":"0x5ddc6580","logIndex":"0x38","removed":false}],"logsBloom":"0x00000000000000000000000000000000008000008000000000000000040000000000000000000000000000000000000010000000000004000000401000000000000000000200000000000008000000000000000000000000000000000200000000008000000000000000000000000000040000020008000000200010000002000000000000000400080080088400000000000100000000000000000200000000800020000000000000000000000000000000080000000000000008000000000000000002000000000000010000001000000000001110000000000000000000000000040000000008000000000000000000000001000100000000000000000000","status":"0x1","to":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","transactionHash":"0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a","transactionIndex":"0x2e","type":"0x0"}}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:25 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '3577'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev1796+g7caed0e6e2
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=txlistinternal&chainid=1&module=account&offset=1000&page=1&sort=asc&txhash=0x7a8ba92a9ca0fa6d2e48d55413bfed7fbdc0cdc9024c3c4e3bc7c3e0f81a917a
+  response:
+    body:
+      string: '{"status":"1","message":"OK","result":[{"blockNumber":"9001164","transactionIndex":"5","timeStamp":"1574724992","from":"0x2e642b8d59b45a1d8c5aef716a84ff44ea665914","to":"0x87d80dbd37e551f58680b4217b23af6a752da83f","value":"141655626571268255","contractAddress":"","input":"","type":"call","gas":"35227","gasUsed":"24705","isError":"0","errCode":""}]}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 15 Dec 2026 11:51:25 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '350'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+version: 1
