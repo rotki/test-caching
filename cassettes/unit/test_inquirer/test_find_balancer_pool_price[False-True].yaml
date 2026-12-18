@@ -5,11 +5,234 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0x38fff2d0&module=proxy&to=0x5c6Ee304399DBdB9C8Ef030aB642B10820DB8F56
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x5c6ee304399dbdb9c8ef030ab642b10820db8f56000200000000000000000014"}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:28 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '103'
+      svid:
+      - '2'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0xf94d46685c6ee304399dbdb9c8ef030ab642b10820db8f56000200000000000000000014&module=proxy&to=0xBA12222222228d8Ba445958a75a0704d566BF2C8
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000000196a42c0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000ba100000625a3754423978a60c9317c58a424e3d000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000168dbfbee0615aa6505eb400000000000000000000000000000000000000000000001e1d13449437a81fcd"}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:29 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '4'
+      content-length:
+      - '615'
+      svid:
+      - '2'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0x18160ddd&module=proxy&to=0x5c6Ee304399DBdB9C8Ef030aB642B10820DB8F56
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000004e9ed411d58674ec5cf46"}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:29 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '4'
+      content-length:
+      - '103'
+      svid:
+      - '2'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.coingecko.com/api/v3/simple/price/?ids=balancer%2Cethereum&vs_currencies=usd
+  response:
+    body:
+      string: '{"balancer":{"usd":0.111112},"ethereum":{"usd":1431.82}}'
+    headers:
+      Accept-Ranges:
+      - bytes
+      CF-RAY:
+      - a6b598987e7e4c3b-TXL
+      Cache-Control:
+      - max-age=30, public, must-revalidate, s-maxage=60
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:29 GMT
+      Server:
+      - cloudflare
+      access-control-allow-headers:
+      - Origin, X-Requested-With, Content-Type, Accept, Authorization
+      access-control-allow-methods:
+      - POST, PUT, DELETE, GET, OPTIONS
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - link, per-page, total
+      access-control-request-method:
+      - '*'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - EXPIRED
+      content-length:
+      - '56'
+      content-security-policy:
+      - default-src 'none'; frame-ancestors 'none'
+      cross-origin-opener-policy:
+      - same-origin
+      cross-origin-resource-policy:
+      - cross-origin
+      etag:
+      - W/"62c5f16f70a3000add1b760b2840234c"
+      permissions-policy:
+      - accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(),
+        microphone=(), payment=(), usb=()
+      referrer-policy:
+      - strict-origin-when-cross-origin
+      vary:
+      - Accept-Encoding, Origin
+      x-content-type-options:
+      - nosniff
+      x-data-source:
+      - '2.0'
+      x-frame-options:
+      - SAMEORIGIN
+      x-permitted-cross-domain-policies:
+      - none
+      x-request-id:
+      - c432f0ae-104b-4c36-8703-e65a1083404d
+      x-runtime:
+      - '0.010184'
+      x-xss-protection:
+      - '0'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
     uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0x38fff2d0&module=proxy&to=0x63E0d47A6964aD1565345Da9bfA66659F4983F02
   response:
@@ -31,7 +254,103 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:31 GMT
+      - Thu, 17 Dec 2026 11:30:30 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '103'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0xf94d466863e0d47a6964ad1565345da9bfa66659f4983f02000000000000000000000681&module=proxy&to=0xBA12222222228d8Ba445958a75a0704d566BF2C8
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000016adaeb000000000000000000000000000000000000000000000000000000000000000300000000000000000000000063e0d47a6964ad1565345da9bfa66659f4983f020000000000000000000000007f39c581f595b53c5cb19bd0b3f8da6c935e2ca0000000000000000000000000d9a442856c234a39a81a089c06451ebaa4306a720000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000800000000000bf755bfead1a9312000000000000000000000000000000000000000000000000000000d0d3f9246e000000000000000000000000000000000000000000000000000001761313d1a4"}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:30 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '743'
+      svid:
+      - '6'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=1&data=0x18160ddd&module=proxy&to=0x63E0d47A6964aD1565345Da9bfA66659F4983F02
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000800000000004db25b89f09640e6d"}
+
+        '
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:31 GMT
       Server:
       - nginx
       Vary:
@@ -43,280 +362,7 @@ interactions:
       content-length:
       - '103'
       svid:
-      - d1
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"query": "\nquery GetPoolPrice($chain: GqlChain!, $poolId: String!) {\n    poolGetPool(chain:
-      $chain, id: $poolId ) {\n        dynamicData {\n          totalLiquidity\n          totalSupply\n        }\n    }\n}\n",
-      "variables": {"chain": "MAINNET", "poolId": "0x63e0d47a6964ad1565345da9bfa66659f4983f02000000000000000000000681"}}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '330'
-      Content-Type:
-      - application/json
-      User-Agent:
-      - python-requests/2.32.3
-    method: POST
-    uri: https://api-v3.balancer.fi/
-  response:
-    body:
-      string: '{"data":{"poolGetPool":{"dynamicData":{"totalLiquidity":"911364.66","totalSupply":"347.944930275840756086"}}}}'
-    headers:
-      Age:
       - '2'
-      CF-RAY:
-      - 945e12efba17dd69-JNB
-      Cache-Control:
-      - public, s-maxage=90, stale-while-revalidate=150
-      Connection:
-      - keep-alive
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Mon, 26 May 2025 14:48:33 GMT
-      Server:
-      - cloudflare
-      Transfer-Encoding:
-      - chunked
-      access-control-allow-credentials:
-      - 'true'
-      access-control-allow-headers:
-      - '*'
-      access-control-allow-methods:
-      - POST, GET, HEAD, OPTIONS
-      access-control-allow-origin:
-      - '*'
-      access-control-expose-headers:
-      - '*'
-      access-control-max-age:
-      - '600'
-      cf-cache-status:
-      - DYNAMIC
-      content-length:
-      - '110'
-      etag:
-      - W/"e0-4E8W0N64dh6/Bauhbb3j8UBZpnw"
-      gcdn-cache:
-      - MISS
-      origin-agent-cluster:
-      - ?1
-      referrer-policy:
-      - no-referrer
-      strict-transport-security:
-      - max-age=15552000; includeSubDomains
-      vary:
-      - chainid
-      - accept-encoding
-      x-cache:
-      - MISS
-      x-cache-hits:
-      - '0'
-      x-content-type-options:
-      - nosniff
-      x-dns-prefetch-control:
-      - 'off'
-      x-download-options:
-      - noopen
-      x-frame-options:
-      - SAMEORIGIN
-      x-permitted-cross-domain-policies:
-      - none
-      x-powered-by:
-      - Stellate
-      x-served-by:
-      - cache-jnb7022-JNB
-      x-xss-protection:
-      - '0'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"query": "\nquery GetPoolPrice($chain: GqlChain!, $poolId: String!) {\n    poolGetPool(chain:
-      $chain, id: $poolId ) {\n        dynamicData {\n          totalLiquidity\n          totalSupply\n        }\n    }\n}\n",
-      "variables": {"chain": "ARBITRUM", "poolId": "0xAeF24dd15Ad265319A5F0Bfa53bF3CD328375B7B"}}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '307'
-      Content-Type:
-      - application/json
-      User-Agent:
-      - python-requests/2.32.3
-    method: POST
-    uri: https://api-v3.balancer.fi/
-  response:
-    body:
-      string: '{"data":{"poolGetPool":{"dynamicData":{"totalLiquidity":"37243.10","totalSupply":"7257.143567543195499513"}}}}'
-    headers:
-      Age:
-      - '98'
-      CF-RAY:
-      - 945e12f97d8773c1-JNB
-      Cache-Control:
-      - public, s-maxage=90, stale-while-revalidate=150
-      Connection:
-      - keep-alive
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Mon, 26 May 2025 14:48:33 GMT
-      Server:
-      - cloudflare
-      Transfer-Encoding:
-      - chunked
-      access-control-allow-credentials:
-      - 'true'
-      access-control-allow-headers:
-      - '*'
-      access-control-allow-methods:
-      - POST, GET, HEAD, OPTIONS
-      access-control-allow-origin:
-      - '*'
-      access-control-expose-headers:
-      - '*'
-      access-control-max-age:
-      - '600'
-      cf-cache-status:
-      - DYNAMIC
-      content-length:
-      - '110'
-      etag:
-      - W/"d8-Zk6/Gtfliq68Rc+wWvNlmvQUxUc"
-      gcdn-cache:
-      - HIT
-      origin-agent-cluster:
-      - ?1
-      referrer-policy:
-      - no-referrer
-      strict-transport-security:
-      - max-age=15552000; includeSubDomains
-      vary:
-      - chainid
-      - accept-encoding
-      x-cache:
-      - HIT
-      x-cache-hits:
-      - '1'
-      x-content-type-options:
-      - nosniff
-      x-dns-prefetch-control:
-      - 'off'
-      x-download-options:
-      - noopen
-      x-frame-options:
-      - SAMEORIGIN
-      x-permitted-cross-domain-policies:
-      - none
-      x-powered-by:
-      - Stellate
-      x-served-by:
-      - cache-jnb7022-JNB
-      x-xss-protection:
-      - '0'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"query": "\nquery GetPoolPrice($chain: GqlChain!, $poolId: String!) {\n    poolGetPool(chain:
-      $chain, id: $poolId ) {\n        dynamicData {\n          totalLiquidity\n          totalSupply\n        }\n    }\n}\n",
-      "variables": {"chain": "ARBITRUM", "poolId": "0x19AD01cDc68d831F8E97A2CF9f552D16315eF175"}}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '307'
-      Content-Type:
-      - application/json
-      User-Agent:
-      - python-requests/2.32.3
-    method: POST
-    uri: https://api-v3.balancer.fi/
-  response:
-    body:
-      string: '{"data":{"poolGetPool":{"dynamicData":{"totalLiquidity":"0.00","totalSupply":"0"}}}}'
-    headers:
-      Age:
-      - '201'
-      CF-RAY:
-      - 945e12fc1fd8cea5-JNB
-      Cache-Control:
-      - public, s-maxage=90, stale-while-revalidate=150
-      Connection:
-      - keep-alive
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Mon, 26 May 2025 14:48:33 GMT
-      Server:
-      - cloudflare
-      Transfer-Encoding:
-      - chunked
-      access-control-allow-credentials:
-      - 'true'
-      access-control-allow-headers:
-      - '*'
-      access-control-allow-methods:
-      - POST, GET, HEAD, OPTIONS
-      access-control-allow-origin:
-      - '*'
-      access-control-expose-headers:
-      - '*'
-      access-control-max-age:
-      - '600'
-      cf-cache-status:
-      - DYNAMIC
-      content-length:
-      - '84'
-      etag:
-      - W/"be-RxDSpTp2wnZ/uGbjZXUNghtyjnM"
-      gcdn-cache:
-      - HIT
-      origin-agent-cluster:
-      - ?1
-      referrer-policy:
-      - no-referrer
-      strict-transport-security:
-      - max-age=15552000; includeSubDomains
-      vary:
-      - chainid
-      - accept-encoding
-      x-cache:
-      - HIT
-      x-cache-hits:
-      - '1'
-      x-content-type-options:
-      - nosniff
-      x-dns-prefetch-control:
-      - 'off'
-      x-download-options:
-      - noopen
-      x-frame-options:
-      - SAMEORIGIN
-      x-permitted-cross-domain-policies:
-      - none
-      x-powered-by:
-      - Stellate
-      x-served-by:
-      - cache-jnb7023-JNB
-      x-xss-protection:
-      - '0'
     status:
       code: 200
       message: OK
@@ -326,53 +372,76 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotkehlchen
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
-    uri: https://coins.llama.fi/prices/current/arbitrum:0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+    uri: https://api.coingecko.com/api/v3/simple/price/?ids=wrapped-steth&vs_currencies=usd
   response:
     body:
-      string: '{"coins":{}}'
+      string: '{"wrapped-steth":{"usd":1791.33}}'
     headers:
       Accept-Ranges:
       - bytes
-      CF-Cache-Status:
-      - EXPIRED
       CF-RAY:
-      - 945e13005f417401-JNB
+      - a6b598a27fa4e504-TXL
+      Cache-Control:
+      - max-age=30, public, must-revalidate, s-maxage=60
       Connection:
       - keep-alive
-      Content-Length:
-      - '12'
       Content-Type:
-      - application/json
+      - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:34 GMT
-      Last-Modified:
-      - Mon, 26 May 2025 14:48:34 GMT
+      - Thu, 17 Dec 2026 11:30:31 GMT
       Server:
       - cloudflare
-      Vary:
-      - Accept-Encoding
-      access-control-allow-credentials:
-      - 'true'
+      access-control-allow-headers:
+      - Origin, X-Requested-With, Content-Type, Accept, Authorization
+      access-control-allow-methods:
+      - POST, PUT, DELETE, GET, OPTIONS
       access-control-allow-origin:
       - '*'
-      apigw-requestid:
-      - LLjSfg84FiAEMUQ=
-      expires:
-      - Mon, 26 May 2025 14:50:20 GMT
-      via:
-      - 1.1 11f976f99ee7e2f3e9332d950afc98c0.cloudfront.net (CloudFront)
-      x-amz-cf-id:
-      - 5NrJfIPCKqYo5yR0UIFumDjMmi4oYJBRJ0jltJG2NwNTTqAyPIG31A==
-      x-amz-cf-pop:
-      - JNB51-P2
-      x-cache:
-      - Miss from cloudfront
+      access-control-expose-headers:
+      - link, per-page, total
+      access-control-request-method:
+      - '*'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - EXPIRED
+      content-length:
+      - '33'
+      content-security-policy:
+      - default-src 'none'; frame-ancestors 'none'
+      cross-origin-opener-policy:
+      - same-origin
+      cross-origin-resource-policy:
+      - cross-origin
+      etag:
+      - W/"a43c364cefbab5cdfb9eb67531e6bcfb"
+      permissions-policy:
+      - accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(),
+        microphone=(), payment=(), usb=()
+      referrer-policy:
+      - strict-origin-when-cross-origin
+      vary:
+      - Accept-Encoding, Origin
+      x-content-type-options:
+      - nosniff
+      x-data-source:
+      - '2.0'
+      x-frame-options:
+      - SAMEORIGIN
+      x-permitted-cross-domain-policies:
+      - none
+      x-request-id:
+      - dd5b541c-f358-43be-9a4c-8754b36380f7
+      x-runtime:
+      - '0.007348'
+      x-xss-protection:
+      - '0'
     status:
       code: 200
       message: OK
@@ -382,18 +451,61 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
-    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab1&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+    uri: https://coins.llama.fi/prices/current/ethereum:0xD9A442856C234a39a81a089C06451EBAa4306a72
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"coins":{"ethereum:0xD9A442856C234a39a81a089C06451EBAa4306a72":{"decimals":18,"symbol":"pufETH","price":1528.9400615231052,"timestamp":1797494875,"confidence":0.99}}}'
+    headers:
+      CF-RAY:
+      - a6b598a3a9348131-TXL
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:31 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-origin:
+      - '*'
+      cf-cache-status:
+      - EXPIRED
+      content-length:
+      - '167'
+      expires:
+      - Thu, 17 Dec 2026 11:35:20 GMT
+      last-modified:
+      - Thu, 17 Dec 2026 11:30:31 GMT
+      vary:
+      - Accept-Encoding
+      - Origin
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xcc77828d&module=proxy&to=0xAeF24dd15Ad265319A5F0Bfa53bF3CD328375B7B
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000020000000000000000000000009e523234d36973f9e38642886197d023c88e307e0000000000000000000000005979d7b546e38e414f7e9822514be443a4800529"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -408,7 +520,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:35 GMT
+      - Thu, 17 Dec 2026 11:30:32 GMT
       Server:
       - nginx
       Vary:
@@ -418,7 +530,7 @@ interactions:
       X-Nginx-Id:
       - '2'
       content-length:
-      - '103'
+      - '294'
       svid:
       - arb2
     status:
@@ -430,18 +542,16 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
-    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xf8b2cb4f0000000000000000000000009e523234d36973f9e38642886197d023c88e307e&module=proxy&to=0xAeF24dd15Ad265319A5F0Bfa53bF3CD328375B7B
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000002517c85741a7b608e661e"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -456,7 +566,53 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:37 GMT
+      - Thu, 17 Dec 2026 11:30:32 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '102'
+      svid:
+      - arb1
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xf8b2cb4f0000000000000000000000005979d7b546e38e414f7e9822514be443a4800529&module=proxy&to=0xAeF24dd15Ad265319A5F0Bfa53bF3CD328375B7B
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000000000005ffb449b0c5a712"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:32 GMT
       Server:
       - nginx
       Vary:
@@ -466,7 +622,7 @@ interactions:
       X-Nginx-Id:
       - '5'
       content-length:
-      - '103'
+      - '102'
       svid:
       - arb1
     status:
@@ -478,18 +634,16 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
-    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000fd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x18160ddd&module=proxy&to=0xAeF24dd15Ad265319A5F0Bfa53bF3CD328375B7B
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000000002d6f663f52d9c0ddfc"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -504,7 +658,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:38 GMT
+      - Thu, 17 Dec 2026 11:30:33 GMT
       Server:
       - nginx
       Vary:
@@ -514,7 +668,7 @@ interactions:
       X-Nginx-Id:
       - '3'
       content-length:
-      - '103'
+      - '102'
       svid:
       - arb2
     status:
@@ -526,18 +680,16 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
-    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x252dba42000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002200000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab10000000000000000000000000000000000000000000000000000000000000bb8000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab100000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab1000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xbce38bd7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001600000000000000000000000009e523234d36973f9e38642886197d023c88e307e00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000004313ce567000000000000000000000000000000000000000000000000000000000000000000000000000000009e523234d36973f9e38642886197d023c88e307e0000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000495d89b41000000000000000000000000000000000000000000000000000000000000000000000000000000009e523234d36973f9e38642886197d023c88e307e0000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000406fdde0300000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000001585aeb00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001a000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000452494e47000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001d44617277696e6961204e6574776f726b204e617469766520546f6b656e000000"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -552,7 +704,419 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:39 GMT
+      - Thu, 17 Dec 2026 11:30:33 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '1382'
+      svid:
+      - arb1
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://coins.llama.fi/prices/current/arbitrum:0x9e523234D36973f9e38642886197D023C88e307e
+  response:
+    body:
+      string: '{"coins":{"arbitrum:0x9e523234D36973f9e38642886197D023C88e307e":{"decimals":18,"symbol":"RING","price":0.00011439353983158923,"timestamp":1797506660,"confidence":0.8126731622179968}}}'
+    headers:
+      CF-RAY:
+      - a6b598b27ea94c3b-TXL
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:34 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-origin:
+      - '*'
+      cf-cache-status:
+      - EXPIRED
+      content-length:
+      - '183'
+      expires:
+      - Thu, 17 Dec 2026 11:35:20 GMT
+      last-modified:
+      - Thu, 17 Dec 2026 11:30:34 GMT
+      vary:
+      - Accept-Encoding
+      - Origin
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xcc77828d&module=proxy&to=0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000020000000000000000000000001310952bc5594852459ee45bfd0df70b34ac5509000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:34 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '4'
+      content-length:
+      - '294'
+      svid:
+      - arb1
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xf8b2cb4f0000000000000000000000001310952bc5594852459ee45bfd0df70b34ac5509&module=proxy&to=0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:35 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '102'
+      svid:
+      - arb1
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xf8b2cb4f000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831&module=proxy&to=0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:35 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '102'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x18160ddd&module=proxy&to=0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:35 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '4'
+      content-length:
+      - '102'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xbce38bd7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001600000000000000000000000001310952bc5594852459ee45bfd0df70b34ac550900000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000004313ce567000000000000000000000000000000000000000000000000000000000000000000000000000000001310952bc5594852459ee45bfd0df70b34ac55090000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000495d89b41000000000000000000000000000000000000000000000000000000000000000000000000000000001310952bc5594852459ee45bfd0df70b34ac55090000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000406fdde0300000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001a00000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000035052460000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000065061726966690000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:36 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '1382'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://coins.llama.fi/prices/current/arbitrum:0x19AD01cDc68d831F8E97A2CF9f552D16315eF175
+  response:
+    body:
+      string: '{"coins":{}}'
+    headers:
+      Accept-Ranges:
+      - bytes
+      CF-RAY:
+      - a6b598c26d8e359e-TXL
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '12'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:36 GMT
+      Server:
+      - cloudflare
+      access-control-allow-origin:
+      - '*'
+      cf-cache-status:
+      - EXPIRED
+      expires:
+      - Thu, 17 Dec 2026 11:35:20 GMT
+      last-modified:
+      - Thu, 17 Dec 2026 11:30:36 GMT
+      vary:
+      - Accept-Encoding
+      - Origin
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab1&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:37 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '2'
+      content-length:
+      - '102'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:37 GMT
       Server:
       - nginx
       Vary:
@@ -562,7 +1126,53 @@ interactions:
       X-Nginx-Id:
       - '3'
       content-length:
-      - '807'
+      - '102'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0xe6a4390500000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000fd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9&module=proxy&to=0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:37 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '4'
+      content-length:
+      - '102'
       svid:
       - arb1
     status:
@@ -574,18 +1184,62 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
+    method: GET
+    uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x252dba42000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002200000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab10000000000000000000000000000000000000000000000000000000000000bb8000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab100000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef17500000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab1000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
+  response:
+    body:
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000196a4aa00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}'
+    headers:
+      Access-Control-Allow-Headers:
+      - Content-Type
+      Access-Control-Allow-Methods:
+      - GET, POST, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Cache-Control:
+      - private
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 17 Dec 2026 11:30:38 GMT
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Nginx-Id:
+      - '5'
+      content-length:
+      - '806'
+      svid:
+      - arb2
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
     uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x252dba42000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002200000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e58310000000000000000000000000000000000000000000000000000000000000bb8000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e583100000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000001585aeb00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000196a4aa00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -600,7 +1254,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:40 GMT
+      - Thu, 17 Dec 2026 11:30:38 GMT
       Server:
       - nginx
       Vary:
@@ -608,11 +1262,11 @@ interactions:
       X-Frame-Options:
       - SAMEORIGIN
       X-Nginx-Id:
-      - '2'
+      - '4'
       content-length:
-      - '807'
+      - '806'
       svid:
-      - arb1
+      - arb2
     status:
       code: 200
       message: OK
@@ -622,18 +1276,16 @@ interactions:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       User-Agent:
-      - rotki/1.38.5.dev414+g38d812308
+      - rotki/1.44.4.dev106+g44d1af366e
     method: GET
     uri: https://api.etherscan.io/v2/api?action=eth_call&chainid=42161&data=0x252dba42000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002200000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000fd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb90000000000000000000000000000000000000000000000000000000000000bb8000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000fd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb900000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000000000000000000000000000000000000000000000000000000000001f98431c8ad98523631ae4a59f267346ea31f984000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000641698ee8200000000000000000000000019ad01cdc68d831f8e97a2cf9f552d16315ef175000000000000000000000000fd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000&module=proxy&to=0xcA11bde05977b3631167028862bE2a173976CA11
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000001585aeb00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}
-
-        '
+      string: '{"jsonrpc":"2.0","id":1,"result":"0x000000000000000000000000000000000000000000000000000000000196a4aa00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000"}'
     headers:
       Access-Control-Allow-Headers:
       - Content-Type
@@ -648,7 +1300,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Mon, 26 May 2025 14:48:41 GMT
+      - Thu, 17 Dec 2026 11:30:39 GMT
       Server:
       - nginx
       Vary:
@@ -656,9 +1308,9 @@ interactions:
       X-Frame-Options:
       - SAMEORIGIN
       X-Nginx-Id:
-      - '2'
+      - '4'
       content-length:
-      - '807'
+      - '806'
       svid:
       - arb1
     status:
