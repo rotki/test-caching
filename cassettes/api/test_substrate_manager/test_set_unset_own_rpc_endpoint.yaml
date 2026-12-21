@@ -1,246 +1,19 @@
 interactions:
 - request:
-    body: null
+    body: '{"jsonrpc": "2.0", "id": 1, "method": "system_chain", "params": []}'
     headers:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - python-requests/2.32.5
-    method: GET
-    uri: https://raw.githubusercontent.com/polkascan/py-scale-codec/v1.0/scalecodec/type_registry/kusama.json
-  response:
-    body:
-      string: "{\n  \"runtime_id\": 9122,\n  \"types\": {\n    \"Address\": \"MultiAddress\",\n
-        \   \"LookupSource\": \"MultiAddress\",\n    \"AccountInfo\": \"AccountInfoWithTripleRefCount\",\n
-        \   \"BlockNumber\": \"U32\",\n    \"LeasePeriod\": \"BlockNumber\",\n    \"Weight\":
-        \"WeightV1\",\n    \"Keys\": {\n      \"type\": \"struct\",\n      \"type_mapping\":
-        [\n         [\"grandpa\", \"AccountId\"],\n         [\"babe\", \"AccountId\"],\n
-        \        [\"im_online\", \"AccountId\"],\n         [\"para_validator\", \"AccountId\"],\n
-        \        [\"para_assignment\", \"AccountId\"],\n         [\"authority_discovery\",
-        \"AccountId\"]\n      ]\n    },\n    \"DispatchInfo\": {\n      \"type\":
-        \"struct\",\n      \"type_mapping\": [\n         [\"weight\", \"Weight\"],\n
-        \        [\"class\", \"DispatchClass\"],\n         [\"paysFee\", \"Pays\"]\n
-        \     ]\n    },\n    \"ProxyType\": {\n      \"type\": \"enum\",\n      \"value_list\":
-        [\n        \"Any\",\n        \"NonTransfer\",\n        \"Governance\",\n        \"Staking\",\n
-        \       \"IdentityJudgement\",\n        \"CancelProxy\"\n      ]\n    },\n
-        \   \"RefCount\": \"u32\",\n    \"ValidatorPrefs\": \"ValidatorPrefsWithBlocked\",\n
-        \   \"CompactAssignments\":  \"CompactAssignmentsWith24\",\n    \"RawSolution\":
-        \"RawSolutionWith24\",\n    \"AssetInstance\": \"AssetInstanceV0\",\n    \"MultiAsset\":
-        \"MultiAssetV0\",\n    \"MultiLocation\": \"MultiLocationV0\",\n    \"Response\":
-        \"ResponseV0\",\n    \"Xcm\": \"XcmV0\",\n    \"XcmOrder\": \"XcmOrderV0\"\n
-        \ },\n  \"versioning\": [\n    {\n      \"runtime_range\": [1019, 1031],\n
-        \     \"types\": {\n        \"DispatchError\": {\n          \"type\": \"struct\",\n
-        \         \"type_mapping\": [\n            [\"module\", \"Option<u8>\"],\n
-        \           [\"error\", \"u8\"]\n          ]\n        }\n      }\n    },\n
-        \   {\n      \"runtime_range\": [1032, null],\n      \"types\": {\n        \"DispatchError\":
-        {\n          \"type\": \"enum\",\n          \"type_mapping\": [\n            [\"Other\",
-        \"Null\"],\n            [\"CannotLookup\", \"Null\"],\n            [\"BadOrigin\",
-        \"Null\"],\n            [\"Module\", \"DispatchErrorModule\"]\n          ]\n
-        \       }\n      }\n    },\n    {\n      \"runtime_range\": [1019, 1037],\n
-        \     \"types\": {\n        \"IdentityInfo\": {\n          \"type\": \"struct\",\n
-        \         \"type_mapping\": [\n             [\"additional\", \"Vec<IdentityInfoAdditional>\"],\n
-        \            [\"display\", \"Data\"],\n             [\"legal\", \"Data\"],\n
-        \            [\"web\", \"Data\"],\n             [\"riot\", \"Data\"],\n             [\"email\",
-        \"Data\"],\n             [\"pgp_fingerprint\", \"Option<H160>\"],\n             [\"image\",
-        \"Data\"]\n          ]\n        }\n      }\n    },\n    {\n      \"runtime_range\":
-        [1038, null],\n      \"types\": {\n        \"IdentityInfo\": {\n          \"type\":
-        \"struct\",\n          \"type_mapping\": [\n             [\"additional\",
-        \"Vec<IdentityInfoAdditional>\"],\n             [\"display\", \"Data\"],\n
-        \            [\"legal\", \"Data\"],\n             [\"web\", \"Data\"],\n             [\"riot\",
-        \"Data\"],\n             [\"email\", \"Data\"],\n             [\"pgp_fingerprint\",
-        \"Option<H160>\"],\n             [\"image\", \"Data\"],\n             [\"twitter\",
-        \"Data\"]\n          ]\n        }\n      }\n    },\n    {\n      \"runtime_range\":
-        [1019, 1042],\n      \"types\": {\n        \"SlashingSpans\": {\n          \"type\":
-        \"struct\",\n          \"type_mapping\": [\n             [\"span_index\",
-        \"SpanIndex\"],\n             [\"last_start\", \"EraIndex\"],\n             [\"prior\",
-        \"Vec<EraIndex>\"]\n          ]\n        }\n      }\n    },\n    {\n      \"runtime_range\":
-        [1043, null],\n      \"types\": {\n        \"SlashingSpans\": {\n          \"type\":
-        \"struct\",\n          \"type_mapping\": [\n             [\"span_index\",
-        \"SpanIndex\"],\n             [\"last_start\", \"EraIndex\"],\n             [\"last_nonzero_slash\",
-        \"EraIndex\"],\n             [\"prior\", \"Vec<EraIndex>\"]\n          ]\n
-        \       }\n      }\n    },\n    {\n      \"runtime_range\": [1019, 1045],\n
-        \     \"types\": {\n        \"StakingLedger\": \"StakingLedgerTo223\",\n        \"BalanceLock\":
-        {\n          \"type\": \"struct\",\n          \"type_mapping\": [\n             [\"id\",
-        \"LockIdentifier\"],\n             [\"amount\", \"Balance\"],\n             [\"until\",
-        \"BlockNumber\"],\n             [\"reasons\", \"WithdrawReasons\"]\n          ]\n
-        \       }\n      }\n    },\n    {\n      \"runtime_range\": [1050, 1056],\n
-        \     \"types\": {\n        \"StakingLedger\": \"StakingLedgerTo240\",\n        \"BalanceLock\":
-        {\n          \"type\": \"struct\",\n          \"type_mapping\": [\n             [\"id\",
-        \"LockIdentifier\"],\n             [\"amount\", \"Balance\"],\n             [\"reasons\",
-        \"Reasons\"]\n          ]\n        }\n      }\n    },\n    {\n      \"runtime_range\":
-        [1057, null],\n      \"types\": {\n        \"StakingLedger\": {\n          \"type\":
-        \"struct\",\n          \"type_mapping\": [\n            [\n              \"stash\",\n
-        \             \"AccountId\"\n            ],\n            [\n              \"total\",\n
-        \             \"Compact<Balance>\"\n            ],\n            [\n              \"active\",\n
-        \             \"Compact<Balance>\"\n            ],\n            [\n              \"unlocking\",\n
-        \             \"Vec<UnlockChunk>\"\n            ],\n            [\n              \"claimed_rewards\",\n
-        \             \"Vec<EraIndex>\"\n            ]\n          ]\n        },\n
-        \       \"BalanceLock\": {\n          \"type\": \"struct\",\n          \"type_mapping\":
-        [\n             [\"id\", \"LockIdentifier\"],\n             [\"amount\", \"Balance\"],\n
-        \            [\"reasons\", \"Reasons\"]\n          ]\n        }\n      }\n
-        \   },\n    {\n      \"runtime_range\": [1019, 1054],\n      \"types\": {\n
-        \       \"ReferendumInfo\": {\n          \"type\": \"struct\",\n          \"type_mapping\":
-        [\n             [\"end\", \"BlockNumber\"],\n             [\"proposal\", \"Proposal\"],\n
-        \            [\"threshold\", \"VoteThreshold\"],\n             [\"delay\",
-        \"BlockNumber\"]\n          ]\n        }\n      }\n    },\n    {\n      \"runtime_range\":
-        [1054, null],\n      \"types\": {\n        \"ReferendumInfo\": {\n          \"type\":
-        \"enum\",\n          \"type_mapping\": [\n            [\"Ongoing\", \"ReferendumStatus\"],\n
-        \           [\"Finished\", \"ReferendumInfoFinished\"]\n          ]\n        }\n
-        \     }\n    },\n    {\n      \"runtime_range\": [1019, 1056],\n      \"types\":
-        {\n        \"WeightV1\": \"u32\",\n        \"Weight\": \"WeightV1\"\n      }\n
-        \   },\n    {\n      \"runtime_range\": [1057, null],\n      \"types\": {\n
-        \       \"WeightV1\": \"u64\",\n        \"Weight\": \"WeightV1\"\n      }\n
-        \   },\n    {\n      \"runtime_range\": [1019, 1061],\n      \"types\": {\n
-        \       \"Heartbeat\": {\n          \"type\": \"struct\",\n          \"type_mapping\":
-        [\n             [\"block_number\", \"BlockNumber\"],\n             [\"network_state\",
-        \"OpaqueNetworkState\"],\n             [\"session_index\", \"SessionIndex\"],\n
-        \            [\"authority_index\", \"AuthIndex\"]\n          ]\n        },\n
-        \       \"DispatchInfo\": {\n          \"type\": \"struct\",\n          \"type_mapping\":
-        [\n             [\"weight\", \"Weight\"],\n             [\"class\", \"DispatchClass\"],\n
-        \            [\"pays_fee\", \"bool\"]\n          ]\n        }\n      }\n    },\n
-        \   {\n      \"runtime_range\": [1062, null],\n      \"types\": {\n        \"Heartbeat\":
-        {\n          \"type\": \"struct\",\n          \"type_mapping\": [\n             [\"block_number\",
-        \"BlockNumber\"],\n             [\"network_state\", \"OpaqueNetworkState\"],\n
-        \            [\"session_index\", \"SessionIndex\"],\n             [\"authority_index\",
-        \"AuthIndex\"],\n             [\"validators_len\", \"u32\"]\n          ]\n
-        \       },\n        \"DispatchInfo\": {\n          \"type\": \"struct\",\n
-        \         \"type_mapping\": [\n             [\"weight\", \"Weight\"],\n             [\"class\",
-        \"DispatchClass\"],\n             [\"pays_fee\", \"Pays\"]\n          ]\n
-        \       }\n      }\n    },\n    {\n      \"runtime_range\": [1019, 2012],\n
-        \     \"types\": {\n        \"OpenTip\": {\n          \"type\": \"struct\",\n
-        \         \"type_mapping\": [\n             [\"reason\", \"Hash\"],\n             [\"who\",
-        \"AccountId\"],\n             [\"finder\", \"Option<OpenTipFinder>\"],\n             [\"closes\",
-        \"Option<BlockNumber>\"],\n             [\"tips\", \"Vec<OpenTipTip>\"]\n
-        \         ]\n        }\n      }\n    },\n    {\n      \"runtime_range\": [2013,
-        null],\n      \"types\": {\n        \"OpenTip\": {\n          \"type\": \"struct\",\n
-        \         \"type_mapping\": [\n             [\"reason\", \"Hash\"],\n             [\"who\",
-        \"AccountId\"],\n             [\"finder\", \"AccountId\"],\n             [\"deposit\",
-        \"Balance\"],\n             [\"closes\", \"Option<BlockNumber>\"],\n             [\"tips\",
-        \"Vec<OpenTipTip>\"],\n             [\"finders_fee\", \"bool\"]\n          ]\n
-        \       }\n      }\n    },\n    {\n      \"runtime_range\": [1019, 2022],\n
-        \     \"types\": {\n        \"CompactAssignments\": \"CompactAssignmentsTo257\"\n
-        \     }\n    },\n    {\n      \"runtime_range\": [2023, 9009],\n      \"types\":
-        {\n        \"CompactAssignments\": \"CompactAssignmentsWith16\",\n        \"RawSolution\":
-        \"RawSolutionWith16\"\n      }\n    },\n    {\n      \"runtime_range\": [9010,
-        null],\n      \"types\": {\n        \"CompactAssignments\": \"CompactAssignmentsWith24\",\n
-        \       \"RawSolution\": \"RawSolutionWith24\"\n      }\n    },\n    {\n      \"runtime_range\":
-        [1019, 2024],\n      \"types\": {\n        \"RefCount\": \"u8\"\n      }\n
-        \   },\n    {\n      \"runtime_range\": [2025, null],\n      \"types\": {\n
-        \       \"RefCount\": \"u32\"\n      }\n    },\n    {\n      \"runtime_range\":
-        [1019, 1045],\n      \"types\": {\n        \"Address\": \"RawAddress\",\n
-        \       \"LookupSource\": \"RawAddress\",\n        \"AccountInfo\": \"AccountInfoWithRefCount\",\n
-        \       \"Keys\": {\n          \"type\": \"struct\",\n          \"type_mapping\":
-        [\n             [\"grandpa\", \"AccountId\"],\n             [\"babe\", \"AccountId\"],\n
-        \            [\"im_online\", \"AccountId\"],\n             [\"authority_discovery\",
-        \"AccountId\"],\n             [\"parachains\", \"AccountId\"]\n          ]\n
-        \       },\n        \"ValidatorPrefs\": \"ValidatorPrefsWithCommission\"\n
-        \     }\n    },\n    {\n      \"runtime_range\": [1050, 2027],\n      \"types\":
-        {\n        \"Address\": \"AccountIdAddress\",\n        \"LookupSource\": \"AccountIdAddress\",\n
-        \       \"AccountInfo\": \"AccountInfoWithRefCount\",\n        \"Keys\": {\n
-        \         \"type\": \"struct\",\n          \"type_mapping\": [\n             [\"grandpa\",
-        \"AccountId\"],\n             [\"babe\", \"AccountId\"],\n             [\"im_online\",
-        \"AccountId\"],\n             [\"authority_discovery\", \"AccountId\"],\n
-        \            [\"parachains\", \"AccountId\"]\n          ]\n        },\n        \"ValidatorPrefs\":
-        \"ValidatorPrefsWithCommission\"\n      }\n    },\n    {\n      \"runtime_range\":
-        [2028, null],\n      \"types\": {\n        \"Address\": \"MultiAddress\",\n
-        \       \"LookupSource\": \"MultiAddress\",\n        \"Keys\": {\n          \"type\":
-        \"struct\",\n          \"type_mapping\": [\n             [\"grandpa\", \"AccountId\"],\n
-        \            [\"babe\", \"AccountId\"],\n             [\"im_online\", \"AccountId\"],\n
-        \            [\"para_validator\", \"AccountId\"],\n             [\"para_assignment\",
-        \"AccountId\"],\n             [\"authority_discovery\", \"AccountId\"]\n          ]\n
-        \       },\n        \"ValidatorPrefs\": \"ValidatorPrefsWithBlocked\"\n      }\n
-        \   },\n    {\n      \"runtime_range\": [2028, 2029],\n      \"types\": {\n
-        \       \"AccountInfo\": \"AccountInfoWithDualRefCount\"\n      }\n    },\n
-        \   {\n      \"runtime_range\": [2030, null],\n      \"types\": {\n        \"AccountInfo\":
-        \"AccountInfoWithTripleRefCount\"\n      }\n    },\n    {\n      \"runtime_range\":
-        [9010, null],\n      \"types\": {\n        \"AssetInstance\": \"AssetInstanceV0\",\n
-        \       \"MultiAsset\": \"MultiAssetV0\",\n        \"MultiLocation\": \"MultiLocationV0\",\n
-        \       \"Response\": \"ResponseV0\",\n        \"Xcm\": \"XcmV0\",\n        \"XcmOrder\":
-        \"XcmOrderV0\"\n      }\n    }\n  ],\n  \"runtime_upgrades\": [\n    [0, 1020],
-        [26669, 1021], [38245, 1022], [54248, 1023], [59659, 1024],\n    [67651, 1025],
-        [82191, 1027], [83238, 1028], [101503, 1029], [203466, 1030],\n    [295787,
-        1031], [461692, 1032], [504329, 1033], [569327, 1038], [587687, 1039],\n    [653183,
-        1040], [693488, 1042], [901442, 1045], [1375086, 1050], [1445458, 1051],\n
-        \   [1472960, 1052], [1475648, 1053], [1491596, 1054], [1574408, 1055], [2064961,
-        1058],\n    [2201991, 1062], [2671528, 2005], [2704202, 2007], [2728002, 2008],
-        [2832534, 2011],\n    [2962294, 2012], [3240000, 2013], [3274408, 2015], [3323565,
-        2019], [3534175, 2022],\n    [3860281, 2023], [4143129, 2024], [4401242, 2025],
-        [4841367, 2026], [5961600, 2027],\n    [6137912, 2028], [6561855, 2029], [7100891,
-        2030], [7468792, 9010], [7668600, 9030],\n    [7812476, 9040], [8010981, 9050],
-        [8073833, 9070], [8555825, 9080], [8945245, 9090]\n  ]\n}\n"
-    headers:
-      Accept-Ranges:
-      - bytes
-      Access-Control-Allow-Origin:
-      - '*'
-      Cache-Control:
-      - max-age=300
-      Connection:
-      - keep-alive
-      Content-Security-Policy:
-      - default-src 'none'; style-src 'unsafe-inline'; sandbox
-      Content-Type:
-      - text/plain; charset=utf-8
-      Cross-Origin-Resource-Policy:
-      - cross-origin
-      Date:
-      - Sun, 09 Nov 2025 17:52:03 GMT
-      ETag:
-      - W/"2a58ec0f68582044933263f07a8553dfa19fd5d67b24127ada6c6caed804b3ae"
-      Expires:
-      - Sun, 09 Nov 2025 17:57:03 GMT
-      Source-Age:
-      - '29'
-      Strict-Transport-Security:
-      - max-age=31536000
-      Vary:
-      - Authorization,Accept-Encoding
-      Via:
-      - 1.1 varnish
-      X-Cache:
-      - HIT
-      X-Cache-Hits:
-      - '1'
-      X-Content-Type-Options:
-      - nosniff
-      X-Fastly-Request-ID:
-      - bd5521f8fd4a6fb39c25351b160ef4a7d68b58c1
-      X-Frame-Options:
-      - deny
-      X-GitHub-Request-Id:
-      - 5D8E:1C603D:E93339:10D5608:6910D1AC
-      X-Served-By:
-      - cache-fra-etou8220030-FRA
-      X-Timer:
-      - S1762710724.534625,VS0,VE4
-      X-XSS-Protection:
-      - 1; mode=block
-      content-length:
-      - '11820'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"jsonrpc": "2.0", "method": "system_chain", "params": [], "id": 1}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       Content-Length:
       - '67'
-      User-Agent:
-      - python-requests/2.32.5
-      cache-control:
-      - no-cache
-      content-type:
+      Content-Type:
       - application/json
+      User-Agent:
+      - python-requests/2.34.2
     method: POST
     uri: https://assethub-kusama.api.onfinality.io/rpc
   response:
@@ -258,7 +31,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sun, 09 Nov 2025 17:52:03 GMT
+      - Fri, 18 Dec 2026 14:20:29 GMT
       Vary:
       - origin, access-control-request-method, access-control-request-headers
       X-Cluster:
@@ -268,84 +41,40 @@ interactions:
       X-Kong-Proxy-Latency:
       - '0'
       X-Kong-Request-Id:
-      - 99384b094ef80b40260fe6148ee16955
-      X-Kong-Upstream-Latency:
-      - '2'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"jsonrpc": "2.0", "method": "rpc_methods", "params": [], "id": 2}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '66'
-      User-Agent:
-      - python-requests/2.32.5
-      cache-control:
-      - no-cache
-      content-type:
-      - application/json
-    method: POST
-    uri: https://assethub-kusama.api.onfinality.io/rpc
-  response:
-    body:
-      string: '{"jsonrpc":"2.0","id":2,"result":{"methods":["account_nextIndex","archive_v1_body","archive_v1_call","archive_v1_finalizedHeight","archive_v1_genesisHash","archive_v1_hashByHeight","archive_v1_header","archive_v1_stopStorage","archive_v1_storage","archive_v1_storageDiff","archive_v1_storageDiff_stopStorageDiff","author_hasKey","author_hasSessionKeys","author_insertKey","author_pendingExtrinsics","author_removeExtrinsic","author_rotateKeys","author_submitAndWatchExtrinsic","author_submitExtrinsic","author_unwatchExtrinsic","chainHead_v1_body","chainHead_v1_call","chainHead_v1_continue","chainHead_v1_follow","chainHead_v1_header","chainHead_v1_stopOperation","chainHead_v1_storage","chainHead_v1_unfollow","chainHead_v1_unpin","chainSpec_v1_chainName","chainSpec_v1_genesisHash","chainSpec_v1_properties","chain_getBlock","chain_getBlockHash","chain_getFinalisedHead","chain_getFinalizedHead","chain_getHead","chain_getHeader","chain_getRuntimeVersion","chain_subscribeAllHeads","chain_subscribeFinalisedHeads","chain_subscribeFinalizedHeads","chain_subscribeNewHead","chain_subscribeNewHeads","chain_subscribeRuntimeVersion","chain_unsubscribeAllHeads","chain_unsubscribeFinalisedHeads","chain_unsubscribeFinalizedHeads","chain_unsubscribeNewHead","chain_unsubscribeNewHeads","chain_unsubscribeRuntimeVersion","childstate_getKeys","childstate_getKeysPaged","childstate_getKeysPagedAt","childstate_getStorage","childstate_getStorageEntries","childstate_getStorageHash","childstate_getStorageSize","dev_getBlockStats","offchain_localStorageClear","offchain_localStorageGet","offchain_localStorageSet","payment_queryFeeDetails","payment_queryInfo","rpc_methods","state_call","state_callAt","state_getChildReadProof","state_getKeys","state_getKeysPaged","state_getKeysPagedAt","state_getMetadata","state_getPairs","state_getReadProof","state_getRuntimeVersion","state_getStorage","state_getStorageAt","state_getStorageHash","state_getStorageHashAt","state_getStorageSize","state_getStorageSizeAt","state_queryStorage","state_queryStorageAt","state_subscribeRuntimeVersion","state_subscribeStorage","state_traceBlock","state_trieMigrationStatus","state_unsubscribeRuntimeVersion","state_unsubscribeStorage","subscribe_newHead","system_accountNextIndex","system_addLogFilter","system_addReservedPeer","system_chain","system_chainType","system_dryRun","system_dryRunAt","system_health","system_localListenAddresses","system_localPeerId","system_name","system_nodeRoles","system_peers","system_properties","system_removeReservedPeer","system_reservedPeers","system_resetLogFilter","system_syncState","system_unstable_networkState","system_version","transactionWatch_v1_submitAndWatch","transactionWatch_v1_unwatch","transaction_v1_broadcast","transaction_v1_stop","unsubscribe_newHead"]}}'
-    headers:
-      Access-Control-Allow-Origin:
-      - '*'
-      Access-Control-Expose-Headers:
-      - '*'
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '2787'
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Sun, 09 Nov 2025 17:52:03 GMT
-      Vary:
-      - origin, access-control-request-method, access-control-request-headers
-      X-Cluster:
-      - nv
-      X-Continent:
-      - NA
-      X-Kong-Proxy-Latency:
-      - '0'
-      X-Kong-Request-Id:
-      - b7dd5b2d4b23d877ab6d2d74b16d8509
+      - 039bb64103e7575f099edc084c3b1d72
       X-Kong-Upstream-Latency:
       - '3'
+      X-Ratelimit-Limit-Hour:
+      - '200'
+      X-Ratelimit-Limit-Minute:
+      - '40'
+      X-Ratelimit-Remaining-Hour:
+      - '190'
+      X-Ratelimit-Remaining-Minute:
+      - '39'
     status:
       code: 200
       message: OK
 - request:
-    body: '{"jsonrpc": "2.0", "method": "chain_getHead", "params": [], "id": 3}'
+    body: '{"jsonrpc": "2.0", "id": 2, "method": "chain_getHeader", "params": []}'
     headers:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       Content-Length:
-      - '68'
-      User-Agent:
-      - python-requests/2.32.5
-      cache-control:
-      - no-cache
-      content-type:
+      - '70'
+      Content-Type:
       - application/json
+      User-Agent:
+      - python-requests/2.34.2
     method: POST
     uri: https://assethub-kusama.api.onfinality.io/rpc
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":3,"result":"0x8a645ed4682ea792834be0ad7ab3739d99e2dbacbb26aae6e9442f07a0686081"}'
+      string: '{"jsonrpc":"2.0","id":2,"result":{"parentHash":"0x5c50e468d0304764d9a066ff30f25e9dba94f8ec2f1c9a6fd53d301271c58f5c","number":"0x180a34b","stateRoot":"0x18313f89c95954f4e6652177194a593f3a7e1da50b8a33856d2670e81117dd1d","extrinsicsRoot":"0x6ccaf90c5e43c3b60cdf005f10c6b6451fcab3013ee469d2ddb00e760b03c053","digest":{"logs":["0x06434d4c53100102020c","0x06434d4c530c020001","0x066175726120b6e2760400000000","0x04525053529026598acd814add0d952668fefb4f193feb99fa92b7fd3500f690cc390416f9284ef4b708","0x0561757261010168d7c32128f7e1c5c739bd26dd9f5c30ded358f7ca71fdb5e13c6b2a73f6d8760400244910c17231837f87e28892381b26355fd52dd848b23709266c2f721d88"]}}}'
     headers:
       Access-Control-Allow-Origin:
       - '*'
@@ -354,11 +83,11 @@ interactions:
       Connection:
       - keep-alive
       Content-Length:
-      - '102'
+      - '642'
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sun, 09 Nov 2025 17:52:03 GMT
+      - Fri, 18 Dec 2026 14:20:29 GMT
       Vary:
       - origin, access-control-request-method, access-control-request-headers
       X-Cluster:
@@ -368,133 +97,40 @@ interactions:
       X-Kong-Proxy-Latency:
       - '0'
       X-Kong-Request-Id:
-      - 1c9dbf0c6d9e602137e42605e428ce75
+      - 3af4c445759c2049e683c97b7141055c
       X-Kong-Upstream-Latency:
-      - '4'
+      - '132'
+      X-Ratelimit-Limit-Hour:
+      - '200'
+      X-Ratelimit-Limit-Minute:
+      - '40'
+      X-Ratelimit-Remaining-Hour:
+      - '189'
+      X-Ratelimit-Remaining-Minute:
+      - '38'
     status:
       code: 200
       message: OK
 - request:
-    body: '{"jsonrpc": "2.0", "method": "chain_getHeader", "params": ["0x8a645ed4682ea792834be0ad7ab3739d99e2dbacbb26aae6e9442f07a0686081"],
-      "id": 4}'
+    body: '{"jsonrpc": "2.0", "id": 3, "method": "system_properties", "params": []}'
     headers:
       Accept:
       - '*/*'
       Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '138'
-      User-Agent:
-      - python-requests/2.32.5
-      cache-control:
-      - no-cache
-      content-type:
-      - application/json
-    method: POST
-    uri: https://assethub-kusama.api.onfinality.io/rpc
-  response:
-    body:
-      string: '{"jsonrpc":"2.0","id":4,"result":{"parentHash":"0x847270861bbb2100d6feef3e2552f591940deeef1f6218850938bb7283b35577","number":"0xb0af20","stateRoot":"0xc91086e68a908e1259478ef638cabf389a5f404499267af18c1566da8628bebb","extrinsicsRoot":"0x4b71183d570085d15e03d46f4b4f8f652fffa38716c4e24043dc964c26525c5a","digest":{"logs":["0x0661757261200f67c10800000000","0x0452505352907a01534bc36c6d11de265a85a8916c9b19f02978b6870dffffbdd7f1baed8efc76b25d07","0x05617572610101b85c74dbd1d1935761c91d80da209c4271a5b2ebaca48713e3596ac02f5d3f0f97da26f3e20f4f382b1fc11ccddee2dfa4d1bf0599b6d50b50e261a1b642cd86"]}}}'
-    headers:
-      Access-Control-Allow-Origin:
-      - '*'
-      Access-Control-Expose-Headers:
-      - '*'
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '593'
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Sun, 09 Nov 2025 17:52:04 GMT
-      Vary:
-      - origin, access-control-request-method, access-control-request-headers
-      X-Cluster:
-      - nv
-      X-Continent:
-      - NA
-      X-Kong-Proxy-Latency:
-      - '0'
-      X-Kong-Request-Id:
-      - 24444a556d35540a39aaa363e08b1430
-      X-Kong-Upstream-Latency:
-      - '3'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '0'
-      User-Agent:
-      - python-requests/2.32.5
-    method: POST
-    uri: https://assethub-kusama.api.subscan.io/api/scan/metadata
-  response:
-    body:
-      string: '{"code":0,"message":"Success","generated_at":1762710718,"data":{"addressType":"2","avgBlockTime":"6.6834","blockNum":"11579168","blockTime":"6","bootTime":"0","commissionAccuracy":"9","count_account":"404262","count_account_all":"724577","count_event":"7998818","count_signed_extrinsic":"344947","count_transfer":"2960906","currentPools":"197","current_era":"8794","current_validator_count":"1000","enabledNewTransferableFormulas":"true","epochLength":"600","epochProcess":"210","eraLength":"3237","eraProcess":"2363","eraStartBlock":"11576805","exist_roles":"onChainIdentity,convictionDelegate,validator,proxy,proxies,multisig,module,activeBlockAuthor,nominator,multisigMember,convictionDelegated,collator","finalized_blockNum":"11579163","history_depth":"84","implName":"statemine","maxNominatorRewardedPerValidator":"-1","min_nominator_bond":"100000000000","networkNode":"statemine","nftsRefreshAt":"1762683288","ref_time_rate":"7594","specVersion":"2000001","tps_15min":"0.024444444444444446","treasuryAccountId":"6d6f646c70792f74727372790000000000000000000000000000000000000000","unbondDuration":"90636","uniquesRefreshAt":"1762709517","validator_count":"1000","waiting_validator":"915"}}'
-    headers:
-      Access-Control-Allow-Credentials:
-      - 'true'
-      Access-Control-Allow-Origin:
-      - ''
-      Access-Control-Expose-Headers:
-      - '*'
-      Cache-Control:
-      - no-store
-      Content-Length:
-      - '1193'
-      Content-Type:
-      - application/json; charset=utf-8
-      Daily-Limit:
-      - '0'
-      Daily-Remaining:
-      - '0'
-      Date:
-      - Sun, 09 Nov 2025 17:52:05 GMT
-      Ratelimit-Limit:
-      - '2'
-      Ratelimit-Remaining:
-      - '1'
-      Retry-After:
-      - '1'
-      Vary:
-      - Origin
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"jsonrpc": "2.0", "method": "system_properties", "params": [], "id": 5}'
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
+      - gzip, deflate, zstd
       Connection:
       - keep-alive
       Content-Length:
       - '72'
-      User-Agent:
-      - python-requests/2.32.5
-      cache-control:
-      - no-cache
-      content-type:
+      Content-Type:
       - application/json
+      User-Agent:
+      - python-requests/2.34.2
     method: POST
     uri: https://assethub-kusama.api.onfinality.io/rpc
   response:
     body:
-      string: '{"jsonrpc":"2.0","id":5,"result":{"ss58Format":2,"tokenDecimals":12,"tokenSymbol":"KSM"}}'
+      string: '{"jsonrpc":"2.0","id":3,"result":{"ss58Format":2,"tokenDecimals":12,"tokenSymbol":"KSM"}}'
     headers:
       Access-Control-Allow-Origin:
       - '*'
@@ -507,7 +143,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sun, 09 Nov 2025 17:52:04 GMT
+      - Fri, 18 Dec 2026 14:20:30 GMT
       Vary:
       - origin, access-control-request-method, access-control-request-headers
       X-Cluster:
@@ -515,11 +151,19 @@ interactions:
       X-Continent:
       - NA
       X-Kong-Proxy-Latency:
-      - '0'
+      - '1'
       X-Kong-Request-Id:
-      - 2666e958c1f48565c6e9156aab200c4b
+      - 5204d20f98745a3c480d944a48c38a25
       X-Kong-Upstream-Latency:
-      - '3'
+      - '60'
+      X-Ratelimit-Limit-Hour:
+      - '200'
+      X-Ratelimit-Limit-Minute:
+      - '40'
+      X-Ratelimit-Remaining-Hour:
+      - '188'
+      X-Ratelimit-Remaining-Minute:
+      - '37'
     status:
       code: 200
       message: OK
